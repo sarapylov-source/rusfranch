@@ -145,9 +145,11 @@
         const group = el('section', null, 'nominee-cohort');
         const headRow = el('div', null, 'cohort-head');
         const headLeft = el('div', null, 'cohort-title-wrap');
+        const catVoters = data.category_voters && data.category_voters[cat] ? Number(data.category_voters[cat]) : 0;
+        const quotaLabel = `Топ-${quota} ${quota === 1 ? 'получает' : 'получают'} награду` + (catVoters ? ` · ${catVoters} проголосовало` : '');
         headLeft.append(
           el('h3', data.categories[cat]),
-          el('span', `Топ-${quota} ${quota === 1 ? 'получает' : 'получают'} награду`, 'cohort-quota')
+          el('span', quotaLabel, 'cohort-quota')
         );
         headRow.append(headLeft);
         if (pollUrl) {
@@ -211,7 +213,7 @@
     const date = new Date(data.updated_at);
     const ts = date.toLocaleString('ru-RU', { timeZone: 'Europe/Moscow', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
     const summary = data.total_votes
-      ? `● Live-рейтинг голосования · ${plural(data.total_votes, 'голос', 'голоса', 'голосов')}` + (data.total_voters ? ` от ${plural(data.total_voters, 'участника', 'участников', 'участников')}` : '') + ` · обновлено ${ts} МСК`
+      ? `● Live-рейтинг из опросов @franchru · ${plural(data.total_votes, 'голос', 'голоса', 'голосов')} · обновлено ${ts} МСК`
       : `Данные обновлены ${ts} МСК`;
     stamp.textContent = summary;
   }
