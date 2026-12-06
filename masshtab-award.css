@@ -24,4 +24,11 @@
 .nominee-vote-fill{height:100%;border-radius:999px;background:#9c8d84;transition:width .4s ease}
 .nominee-card.is-leader .nominee-vote-fill{background:var(--red)}
 #nomineeUpdated{font-weight:600;color:#4f453f}
-@media(max-width:600px){.cohort-vote-btn{width:100%;justify-content:center}}
+.vote-cta-banner{margin-top:44px;padding:36px 40px;border-radius:26px;background:#161210;color:#f7f1ea;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;box-shadow:0 16px 40px #16121024}
+.vote-cta-copy{flex:1;min-width:260px}
+.vote-cta-stat{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;line-height:1.1}
+.vote-cta-prefix,.vote-cta-suffix{font-size:clamp(22px,2.8vw,32px);font-weight:700;color:#f7f1ea}
+.vote-cta-num{font-family:var(--font-display,inherit);font-size:clamp(44px,6vw,72px);font-weight:900;color:var(--red);letter-spacing:-.03em;line-height:1}
+.vote-cta-sub{margin-top:12px;font-size:clamp(16px,1.8vw,20px);color:#ffffffc4;font-weight:500}
+.vote-cta-btn{padding:16px 32px;font-size:16px;font-weight:800;white-space:nowrap;flex-shrink:0}
+@media(max-width:600px){.cohort-vote-btn,.vote-cta-btn{width:100%;justify-content:center}.vote-cta-banner{padding:26px 22px}}

@@ -198,6 +198,24 @@
         root.append(group);
       });
 
+      if (data.total_votes) {
+        const banner = el('div', null, 'vote-cta-banner');
+        const left = el('div', null, 'vote-cta-copy');
+        const numFormatted = new Intl.NumberFormat('ru-RU').format(data.total_votes);
+        const statRow = el('div', null, 'vote-cta-stat');
+        statRow.append(
+          el('span', 'Проголосовало ', 'vote-cta-prefix'),
+          el('strong', numFormatted, 'vote-cta-num'),
+          el('span', ' человек', 'vote-cta-suffix')
+        );
+        left.append(
+          statRow,
+          el('p', 'Голосование скоро завершится — не жди, голосуй!', 'vote-cta-sub')
+        );
+        banner.append(left, linkBtn('Проголосовать ↗', 'https://t.me/franchru/20274', 'btn btn-red vote-cta-btn'));
+        root.append(banner);
+      }
+
       if (dialog.open) {
         const n = data.nominees.find(n => n.id === activeId);
         if (n) details(n);
