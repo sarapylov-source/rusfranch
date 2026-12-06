@@ -2,3 +2,26 @@
 .award-grid>*{min-width:0}.award-shot{width:100%;max-width:100%}.award .btn{white-space:normal;max-width:100%;text-align:center}.award .section-title{overflow-wrap:anywhere}@media(max-width:1000px){.award-shot{max-width:420px}}
 /* Compact directory on the community's warm background. */
 .award-mechanics{padding:0;margin-top:24px}.award-mechanics summary{padding:22px 28px;cursor:pointer;font-size:21px;font-weight:700;list-style-position:inside}.award-mechanics summary span{display:inline-block;margin-left:16px;color:#ffffff8c;font-size:13px;font-weight:400}.award-mechanics[open] summary{border-bottom:1px solid #ffffff1a}.award-rules-content{padding:26px 28px}.award-rules-content h3{font-size:25px}.award-dates{margin-top:32px}.nominees-section{background:var(--bg);color:#171717;padding:72px 0}.nominees-section .noms{margin-top:0}.nominees-section .noms-head p,.nominees-section .nominee-empty,.nominees-section #nomineeUpdated{color:#69605a}.nominee-cohort{margin-top:30px}.nominee-cohort>h3{font-size:20px;max-width:800px}.nominee-grid{grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:16px}.nominee-card{border:1px solid #1a1a1a12;border-radius:16px;background:#fff9f4;padding:20px 12px 16px;text-align:center;box-shadow:0 2px 12px #00000006;transition:transform .2s,border-color .2s}.nominee-card:hover{transform:translateY(-3px);border-color:var(--red)}.nominee-photo{width:84px;height:84px;aspect-ratio:1;border-radius:50%;margin:0 auto}.nominee-photo .nominee-initials{font-size:28px}.nominee-photo img{object-position:center 25%}.nominee-card-text{padding:14px 0 0}.nominee-card h4{font-size:16px;line-height:1.3;min-height:42px}.nominee-card p{font-size:13px;line-height:1.4;min-height:36px;color:#71635b;margin:6px 0 12px;overflow-wrap:anywhere}.nominee-card .nom-btn{font-size:12px;padding:8px 16px;color:#222;border-color:#2223;width:auto}.nominee-card .nom-btn:hover{color:#fff}.nominee-dialog-photo{width:190px;height:190px;aspect-ratio:1}.nominee-dialog-photo img{object-position:center 25%}@media(max-width:600px){.nominees-section{padding:48px 0}.nominee-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.nominee-card{padding:16px 10px}.nominee-photo{width:76px;height:76px}.nominee-card h4{font-size:15px}.award-mechanics summary{padding:20px;font-size:19px}.award-mechanics summary span{display:block;margin:8px 0 0}.award-rules-content{padding:20px}.nominee-dialog-photo{width:170px;height:170px}}
+/* Live voting leaderboard styles */
+.cohort-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.cohort-title-wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cohort-title-wrap h3{margin:0;font-size:20px;line-height:1.3}
+.cohort-quota{display:inline-flex;align-items:center;padding:5px 12px;border-radius:999px;background:#e84c1e18;color:var(--red);font-size:12px;font-weight:700;letter-spacing:.02em}
+.cohort-vote-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:999px;background:var(--red);color:#fff;font-size:13px;font-weight:700;text-decoration:none;transition:transform .15s,opacity .15s;white-space:nowrap}
+.cohort-vote-btn:hover{transform:translateY(-1px);opacity:.92}
+.nominee-card{position:relative;display:flex;flex-direction:column;align-items:center}
+.nominee-card.is-leader{border-color:#e84c1e55;background:linear-gradient(180deg,#fff6ef 0%,#fff9f4 100%);box-shadow:0 6px 20px #e84c1e14}
+.nominee-rank{display:inline-flex;align-items:center;justify-content:center;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.02em;background:#1a1a1a0f;color:#5f534c;margin-bottom:12px}
+.nominee-rank.leader{background:var(--red);color:#fff}
+.nominee-photo{width:88px;height:88px}
+.nominee-card-text{width:100%;display:flex;flex-direction:column;flex:1;align-items:center}
+.nominee-card p.nominee-org{min-height:34px;margin:4px 0 10px}
+.nominee-vote-box{width:100%;margin:auto 0 14px;padding:8px 10px;border-radius:12px;background:#1a1a1a07}
+.nominee-card.is-leader .nominee-vote-box{background:#e84c1e10}
+.nominee-votes-count{font-size:13px;font-weight:800;color:#171717;margin-bottom:6px}
+.nominee-card.is-leader .nominee-votes-count{color:var(--red)}
+.nominee-vote-bar{width:100%;height:6px;border-radius:999px;background:#1a1a1a14;overflow:hidden}
+.nominee-vote-fill{height:100%;border-radius:999px;background:#9c8d84;transition:width .4s ease}
+.nominee-card.is-leader .nominee-vote-fill{background:var(--red)}
+#nomineeUpdated{font-weight:600;color:#4f453f}
+@media(max-width:600px){.cohort-vote-btn{width:100%;justify-content:center}}
