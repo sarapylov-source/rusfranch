@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Сообщество в людях и цифрах — Франчайзинг по-русски</title>
-<meta name="description" content="Кто внутри сообщества «Франчайзинг по-русски»: 1411 участников, около 10 000 точек за плечами, собственники крупнейших сетей России.">
+<meta name="description" content="Кто внутри сообщества «Франчайзинг по-русски»: 1 500+ участников, более 30 000 франчайзинговых точек за плечами, собственники и топ-менеджеры крупнейших сетей России.">
 <link rel="icon" href="favicon.ico">
 <style>
 :root{
@@ -14,13 +14,13 @@
 *{box-sizing:border-box}
 body{margin:0; background:var(--bg); color:var(--ink);
   font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  -webkit-font-smoothing:antialiased}
+  -webkit-font-smoothing:antialiased; overflow-x:hidden}
 .wrap{max-width:1180px; margin:0 auto; padding:0 24px}
 a{color:inherit}
 h2{font-size:clamp(26px,3.4vw,40px); font-weight:900; letter-spacing:-.02em; margin:0 0 14px; line-height:1.1}
-.lead{font-size:18px; color:var(--muted); max-width:640px; margin:0 0 40px}
+.lead{font-size:18px; color:var(--muted); max-width:660px; margin:0 0 40px}
 
-/* шапка — как на остальных страницах сайта */
+/* шапка */
 .header{position:fixed; top:0; left:0; right:0; z-index:100; padding:18px 40px;
   display:flex; align-items:center; justify-content:space-between;
   transition:background .3s, box-shadow .3s}
@@ -45,53 +45,67 @@ h2{font-size:clamp(26px,3.4vw,40px); font-weight:900; letter-spacing:-.02em; mar
     justify-content:center; height:100vh; gap:22px; transform:translateX(100%);
     transition:transform .3s}
   .nav.open{transform:translateX(0)}
-  .nav a{font-size:13.5px}
+  .nav a{font-size:15px}
 }
-.hero{padding:120px 0 50px}
+.hero{padding:120px 0 44px}
 
 /* первый экран */
 .eyebrow{color:var(--accent); font-weight:800; font-size:13px; letter-spacing:.14em;
   text-transform:uppercase; margin:0 0 14px}
 h1{margin:0 0 18px; font-size:clamp(34px,6vw,64px); line-height:1.02; font-weight:900; letter-spacing:-.03em}
 h1 .hl{color:var(--accent)}
-.hero p{font-size:20px; color:var(--muted); max-width:660px; margin:0}
+.hero p{font-size:20px; color:var(--muted); max-width:680px; margin:0}
 
 /* цифры */
-.figures{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; margin:44px 0 70px}
+.figures{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; margin:40px 0 44px}
 @media(max-width:900px){.figures{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .fig{background:#fff; border-radius:18px; padding:26px 22px}
 .fig b{display:block; font-size:clamp(30px,3.6vw,42px); font-weight:900; line-height:1; letter-spacing:-.02em}
 .fig span{display:block; margin-top:8px; font-size:14px; color:var(--muted)}
 .fig.accent{background:var(--accent); color:#fff}
-.fig.accent span{color:rgba(255,255,255,.85)}
+.fig.accent span{color:rgba(255,255,255,.88)}
+
+/* карусель брендов — как на главной */
+.marquee-wrap{margin:0 0 64px}
+.marquee-label{font-size:12px; font-weight:800; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--muted); margin:0 0 14px}
+.marquee{overflow:hidden; white-space:nowrap; padding:28px 0;
+  border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  mask-image:linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  -webkit-mask-image:linear-gradient(to right, transparent, #000 6%, #000 94%, transparent)}
+.marquee-inner{display:inline-flex; gap:44px; animation:marquee 48s linear infinite}
+.marquee:hover .marquee-inner{animation-play-state:paused}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.marquee-item{font-weight:900; font-size:clamp(20px,2.5vw,32px); letter-spacing:-.02em;
+  color:#e8643a; display:inline-flex; align-items:center; gap:44px}
+.marquee-dot{width:8px; height:8px; background:var(--accent); border-radius:50%; flex-shrink:0}
 
 /* сети */
 .nets{background:var(--dark); color:#fff; border-radius:28px; padding:52px 44px; margin-bottom:70px}
 @media(max-width:700px){.nets{padding:34px 22px}}
 .nets h2{color:#fff}
 .nets .lead{color:rgba(255,255,255,.7)}
-.net-face{width:44px; height:44px; border-radius:50%; object-fit:cover; flex:0 0 44px; background:#3a2e28}
-.net-row{display:flex; align-items:center; gap:16px; padding:14px 0;
-  border-bottom:1px solid rgba(255,255,255,.12); flex-wrap:wrap}
+.net-face{width:46px; height:46px; border-radius:50%; object-fit:cover; flex:0 0 46px; background:#3a2e28}
+.net-row{display:flex; align-items:center; gap:16px; padding:13px 0;
+  border-bottom:1px solid rgba(255,255,255,.11); flex-wrap:wrap}
 .net-row:last-of-type{border-bottom:0}
-.net-who{font-weight:800; font-size:18px; min-width:190px}
-.net-who a{color:#fff; text-decoration:none; border-bottom:1px solid rgba(255,255,255,.3)}
-.net-who a:hover{border-color:var(--accent); color:var(--accent)}
-.net-brand{color:rgba(255,255,255,.72); flex:1; min-width:140px}
-.net-count{font-weight:800; color:var(--accent); font-size:19px; white-space:nowrap}
+.net-who{font-weight:800; font-size:17.5px; min-width:205px; color:#fff}
+.net-brand{color:rgba(255,255,255,.74); flex:1; min-width:160px}
+.net-count{font-weight:800; color:var(--accent); font-size:18px; white-space:nowrap}
 .net-more{margin-top:26px; padding-top:24px; border-top:1px solid rgba(255,255,255,.12);
-  color:rgba(255,255,255,.75)}
+  color:rgba(255,255,255,.78); font-size:16px}
 .net-more b{color:#fff}
 .managers{margin-top:34px; padding-top:28px; border-top:1px solid rgba(255,255,255,.12)}
-.managers h3{margin:0 0 18px; font-size:16px; font-weight:700; color:rgba(255,255,255,.55);
+.managers h3{margin:0 0 20px; font-size:15px; font-weight:700; color:rgba(255,255,255,.55);
   text-transform:uppercase; letter-spacing:.08em}
-.mgr-row{display:flex; align-items:center; gap:14px; margin-bottom:14px}
-.mgr-row img{width:44px; height:44px; border-radius:50%; object-fit:cover; flex:0 0 44px; background:#3a2e28}
-.mgr-row b{display:block; font-size:16px}
-.mgr-row b a{color:#fff; text-decoration:none; border-bottom:1px solid rgba(255,255,255,.3)}
-.mgr-row b a:hover{color:var(--accent); border-color:var(--accent)}
-.mgr-row span{display:block; color:rgba(255,255,255,.62); font-size:14px}
-.brands{margin-top:26px; color:rgba(255,255,255,.6); font-size:15px}
+.mgr-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px 28px}
+@media(max-width:860px){.mgr-grid{grid-template-columns:1fr}}
+.mgr-row{display:flex; align-items:center; gap:14px}
+.mgr-row img{width:46px; height:46px; border-radius:50%; object-fit:cover; flex:0 0 46px; background:#3a2e28}
+.mgr-row b{display:block; font-size:15.5px; color:#fff}
+.mgr-row span{display:block; color:rgba(255,255,255,.64); font-size:13.5px; line-height:1.4}
+.brands{margin-top:28px; padding-top:22px; border-top:1px solid rgba(255,255,255,.12);
+  color:rgba(255,255,255,.65); font-size:15px; line-height:1.65}
 .brands b{color:#fff}
 
 /* состав */
@@ -121,21 +135,18 @@ h1 .hl{color:var(--accent)}
 .manifest .strong{font-size:21px; font-weight:700; color:#fff}
 .manifest hr{border:0; border-top:1px solid rgba(255,255,255,.25); margin:28px 0}
 
-/* облако лиц */
+/* облако лиц (статические локальные фото, без ссылок на TG) */
 .cloud{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:70px}
-.cloud-loading{color:var(--muted); padding:40px 0}
-/* Обрезку по кругу вешаем на картинку, а не на ссылку:
-   overflow:hidden на родителе резал бы всплывающую подпись. */
-.cloud a{
-  display:block; width:66px; height:66px; position:relative; text-decoration:none;
+.cloud .face{
+  display:block; width:66px; height:66px; position:relative; cursor:default;
   transition:transform .18s ease;
 }
-.cloud a:hover{transform:scale(1.35); z-index:20}
+.cloud .face:hover{transform:scale(1.35); z-index:20}
 .cloud img{
   width:100%; height:100%; object-fit:cover; display:block; border-radius:50%;
   background:#e8d9d0; transition:box-shadow .18s ease;
 }
-.cloud a:hover img{box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.cloud .face:hover img{box-shadow:0 10px 26px rgba(0,0,0,.22)}
 .cloud .tip{
   position:absolute; left:50%; top:calc(100% + 8px); transform:translateX(-50%) scale(.72);
   transform-origin:top center;
@@ -150,8 +161,8 @@ h1 .hl{color:var(--accent)}
   content:''; position:absolute; left:50%; top:-5px; transform:translateX(-50%);
   border:5px solid transparent; border-top:0; border-bottom-color:var(--dark);
 }
-.cloud a:hover .tip{opacity:1; transform:translateX(-50%) scale(.76)}
-@media(max-width:600px){.cloud a{width:52px; height:52px}}
+.cloud .face:hover .tip{opacity:1; transform:translateX(-50%) scale(.76)}
+@media(max-width:600px){.cloud .face{width:52px; height:52px}}
 
 /* статистика чата */
 .stats-row{display:grid; grid-template-columns:1.1fr .9fr; gap:34px; align-items:center; margin-bottom:70px}
@@ -163,16 +174,25 @@ h1 .hl{color:var(--accent)}
 .stats-list b{color:var(--accent); font-size:20px; font-weight:800; margin-right:8px}
 .stats-img{width:100%; border-radius:20px; display:block; box-shadow:0 8px 30px rgba(0,0,0,.10)}
 
-/* финал */
-.cta{background:#fff; border-radius:28px; padding:52px 44px; margin-bottom:80px; text-align:center}
-@media(max-width:700px){.cta{padding:36px 22px}}
-.cta h2{margin-bottom:12px}
-.cta p{color:var(--muted); max-width:560px; margin:0 auto 28px; font-size:17px}
-.btns{display:flex; gap:14px; justify-content:center; flex-wrap:wrap}
+/* блок основателя и партнёрства */
+.founder-cta{background:#fff; border-radius:28px; padding:48px 44px; margin-bottom:80px;
+  display:grid; grid-template-columns:220px 1fr; gap:40px; align-items:center;
+  box-shadow:0 12px 40px rgba(26,22,20,.06)}
+@media(max-width:760px){.founder-cta{grid-template-columns:1fr; padding:34px 22px; text-align:center}}
+.founder-photo{width:220px; height:260px; border-radius:22px; object-fit:cover; object-position:top center; display:block}
+@media(max-width:760px){.founder-photo{width:180px; height:210px; margin:0 auto}}
+.founder-role{color:var(--accent); font-weight:800; font-size:12.5px; letter-spacing:.12em;
+  text-transform:uppercase; margin:0 0 8px}
+.founder-cta h2{margin:0 0 12px; font-size:clamp(26px,3vw,36px)}
+.founder-cta p{color:var(--muted); font-size:16.5px; margin:0 0 24px; max-width:580px}
+@media(max-width:760px){.founder-cta p{margin:0 auto 24px}}
+.btns{display:flex; gap:14px; flex-wrap:wrap}
+@media(max-width:760px){.btns{justify-content:center}}
 .btn{display:inline-flex; align-items:center; gap:8px; background:var(--accent); color:#fff;
-  border-radius:999px; padding:16px 32px; font-weight:700; text-decoration:none; font-size:16px}
+  border-radius:999px; padding:15px 30px; font-weight:700; text-decoration:none; font-size:15.5px;
+  transition:transform .18s, box-shadow .18s}
 .btn.ghost{background:var(--accent-soft); color:var(--accent)}
-.btn:hover{transform:translateY(-1px)}
+.btn:hover{transform:translateY(-2px); box-shadow:0 8px 24px rgba(244,71,31,.22)}
 
 footer{border-top:1px solid var(--line); padding:44px 0 60px; color:var(--muted); font-size:14px}
 .foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:32px; margin-bottom:34px}
@@ -191,7 +211,7 @@ footer{border-top:1px solid var(--line); padding:44px 0 60px; color:var(--muted)
 
 <header class="header" id="header">
   <a class="logo" href="index.html"><span>ФРАНЧАЙЗИНГ</span> <span class="logo-accent">ПО-РУССКИ</span></a>
-  <nav class="nav" id="nav"><a href="index.html">Сообщество</a><a href="about.html" class="here">О нас</a><a href="subscribe.html">Подписка</a><a href="resident.html">Резидентам</a><a href="tour2.html">Тур-Де-Франч</a><a href="market.html">Franch-Marketing</a><a href="masshtab.html">Масштаб</a><a href="info.html">Справочник</a><a href="partners.html">Партнёрам</a><a href="blog.html">Блог</a><a href="https://t.me/franchru" class="nav-cta" target="_blank">Вступить</a></nav>
+  <nav class="nav" id="nav"><a href="index.html">Сообщество</a><a href="about.html" class="here">О нас</a><a href="subscribe.html">Подписка</a><a href="resident.html">Резидентам</a><a href="tour2.html">Тур-Де-Франч</a><a href="market.html">Franch-Marketing</a><a href="masshtab.html">Масштаб</a><a href="partners.html">Партнёрам</a><a href="founder.html">Основатель</a><a href="blog.html">Блог</a><a href="https://t.me/franchru" class="nav-cta" target="_blank">Вступить</a></nav>
   <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
 </header>
 
@@ -200,108 +220,172 @@ footer{border-top:1px solid var(--line); padding:44px 0 60px; color:var(--muted)
   <header class="hero">
     <p class="eyebrow">Сообщество</p>
     <h1>В людях <span class="hl">и цифрах</span></h1>
-    <p>Год назад мы собрались в чате обсуждать франчайзинг.
-       Сегодня за участниками сообщества — более 11 000 работающих точек.</p>
+    <p>Мы объединили основателей и руководителей крупнейших франчайзинговых сетей страны.
+       Сегодня за участниками сообщества — более 30 000 работающих франчайзинговых точек.</p>
   </header>
 
   <section class="figures">
-    <div class="fig accent"><b>~11 500</b><span>точек за участниками</span></div>
-    <div class="fig"><b>1411</b><span>участников сообщества</span></div>
-    <div class="fig"><b>419</b><span>писали в чат за год</span></div>
-    <div class="fig"><b>33</b><span>города России и СНГ</span></div>
+    <div class="fig accent"><b>30 000+</b><span>франчайзинговых точек за участниками</span></div>
+    <div class="fig"><b>1 500+</b><span>участников сообщества</span></div>
+    <div class="fig"><b>250+</b><span>действующих франчайзинговых сетей</span></div>
+    <div class="fig"><b>50+</b><span>городов России, СНГ и мира</span></div>
+  </section>
+
+  <section class="marquee-wrap" aria-label="Бренды в сообществе">
+    <p class="marquee-label">Бренды, представленные в сообществе</p>
+    <div class="marquee">
+      <div class="marquee-inner">
+        <span class="marquee-item">ПЯТЁРОЧКА <span class="marquee-dot"></span></span><span class="marquee-item">DODO BRANDS <span class="marquee-dot"></span></span><span class="marquee-item">INVELLECT <span class="marquee-dot"></span></span><span class="marquee-item">LIFEHACKER COFFEE <span class="marquee-dot"></span></span><span class="marquee-item">HOHORO <span class="marquee-dot"></span></span><span class="marquee-item">TAKE &amp; WAKE <span class="marquee-dot"></span></span><span class="marquee-item">COFFEE LIKE <span class="marquee-dot"></span></span><span class="marquee-item">ЧИО-ЧИО <span class="marquee-dot"></span></span><span class="marquee-item">COLIZEUM <span class="marquee-dot"></span></span><span class="marquee-item">FIT SERVICE <span class="marquee-dot"></span></span><span class="marquee-item">20×80 <span class="marquee-dot"></span></span><span class="marquee-item">ЧЕБУРЕКМИ <span class="marquee-dot"></span></span><span class="marquee-item">LASER LOVE <span class="marquee-dot"></span></span><span class="marquee-item">МПР <span class="marquee-dot"></span></span><span class="marquee-item">CYBERX <span class="marquee-dot"></span></span><span class="marquee-item">KDL <span class="marquee-dot"></span></span><span class="marquee-item">СИТИЛАБ <span class="marquee-dot"></span></span><span class="marquee-item">ХЛЕБНИК <span class="marquee-dot"></span></span><span class="marquee-item">НАСТОЯЩАЯ ПЕКАРНЯ <span class="marquee-dot"></span></span><span class="marquee-item">MYBOX <span class="marquee-dot"></span></span><span class="marquee-item">БЭБИ-КЛУБ <span class="marquee-dot"></span></span><span class="marquee-item">4HANDS <span class="marquee-dot"></span></span><span class="marquee-item">OLDBOY <span class="marquee-dot"></span></span><span class="marquee-item">BIORISE <span class="marquee-dot"></span></span><span class="marquee-item">МЯТА <span class="marquee-dot"></span></span><span class="marquee-item">ДРУГИЕ МИРЫ <span class="marquee-dot"></span></span><span class="marquee-item">ЧЕМПИОНИКА <span class="marquee-dot"></span></span><span class="marquee-item">ЮНИОР <span class="marquee-dot"></span></span><span class="marquee-item">РОББО <span class="marquee-dot"></span></span><span class="marquee-item">ЗДРАСТЕ <span class="marquee-dot"></span></span><span class="marquee-item">SUBJOY <span class="marquee-dot"></span></span><span class="marquee-item">ENERGO <span class="marquee-dot"></span></span><span class="marquee-item">СТАРИК ХИНКАЛЫЧ <span class="marquee-dot"></span></span><span class="marquee-item">MIUZ DIAMONDS <span class="marquee-dot"></span></span><span class="marquee-item">GAGAWA <span class="marquee-dot"></span></span><span class="marquee-item">ПЯТЁРОЧКА <span class="marquee-dot"></span></span><span class="marquee-item">DODO BRANDS <span class="marquee-dot"></span></span><span class="marquee-item">INVELLECT <span class="marquee-dot"></span></span><span class="marquee-item">LIFEHACKER COFFEE <span class="marquee-dot"></span></span><span class="marquee-item">HOHORO <span class="marquee-dot"></span></span><span class="marquee-item">TAKE &amp; WAKE <span class="marquee-dot"></span></span><span class="marquee-item">COFFEE LIKE <span class="marquee-dot"></span></span><span class="marquee-item">ЧИО-ЧИО <span class="marquee-dot"></span></span><span class="marquee-item">COLIZEUM <span class="marquee-dot"></span></span><span class="marquee-item">FIT SERVICE <span class="marquee-dot"></span></span><span class="marquee-item">20×80 <span class="marquee-dot"></span></span><span class="marquee-item">ЧЕБУРЕКМИ <span class="marquee-dot"></span></span><span class="marquee-item">LASER LOVE <span class="marquee-dot"></span></span><span class="marquee-item">МПР <span class="marquee-dot"></span></span><span class="marquee-item">CYBERX <span class="marquee-dot"></span></span><span class="marquee-item">KDL <span class="marquee-dot"></span></span><span class="marquee-item">СИТИЛАБ <span class="marquee-dot"></span></span><span class="marquee-item">ХЛЕБНИК <span class="marquee-dot"></span></span><span class="marquee-item">НАСТОЯЩАЯ ПЕКАРНЯ <span class="marquee-dot"></span></span><span class="marquee-item">MYBOX <span class="marquee-dot"></span></span><span class="marquee-item">БЭБИ-КЛУБ <span class="marquee-dot"></span></span><span class="marquee-item">4HANDS <span class="marquee-dot"></span></span><span class="marquee-item">OLDBOY <span class="marquee-dot"></span></span><span class="marquee-item">BIORISE <span class="marquee-dot"></span></span><span class="marquee-item">МЯТА <span class="marquee-dot"></span></span><span class="marquee-item">ДРУГИЕ МИРЫ <span class="marquee-dot"></span></span><span class="marquee-item">ЧЕМПИОНИКА <span class="marquee-dot"></span></span><span class="marquee-item">ЮНИОР <span class="marquee-dot"></span></span><span class="marquee-item">РОББО <span class="marquee-dot"></span></span><span class="marquee-item">ЗДРАСТЕ <span class="marquee-dot"></span></span><span class="marquee-item">SUBJOY <span class="marquee-dot"></span></span><span class="marquee-item">ENERGO <span class="marquee-dot"></span></span><span class="marquee-item">СТАРИК ХИНКАЛЫЧ <span class="marquee-dot"></span></span><span class="marquee-item">MIUZ DIAMONDS <span class="marquee-dot"></span></span><span class="marquee-item">GAGAWA <span class="marquee-dot"></span></span>
+      </div>
+    </div>
   </section>
 
   <section class="nets">
     <h2>Не рынок,<br>а конкретные люди</h2>
-    <p class="lead">За каждым именем — работающая сеть. И каждому можно
-       написать в личку.</p>
+    <p class="lead">За каждым именем — работающая сеть, реальная выручка и сотни открытых точек.</p>
 
     <div class="net-row">
-      <img class="net-face" src="owners/nabiullin.jpg" alt="" loading="lazy">
-      <span class="net-who"><a href="https://t.me/ilnaznabiullin" target="_blank" rel="noopener">Ильназ Набиуллин</a></span>
-      <span class="net-brand">Чио-Чио</span>
-      <span class="net-count">1000+ парикмахерских</span>
+      <img class="net-face" src="owners/nabiullin.jpg" alt="Ильназ Набиуллин" loading="lazy">
+      <span class="net-who">Ильназ Набиуллин</span>
+      <span class="net-brand">Чио-Чио · бьюти-холдинг INBRAND</span>
+      <span class="net-count">1 000+ точек</span>
     </div>
     <div class="net-row">
-      <img class="net-face" src="owners/dolgov.jpg" alt="" loading="lazy">
-      <span class="net-who"><a href="https://t.me/dolgovalexandr" target="_blank" rel="noopener">Александр Долгов</a></span>
-      <span class="net-brand">Чебурек.ми · Laser.Love</span>
+      <img class="net-face" src="owners/dolgov.jpg" alt="Александр Долгов" loading="lazy">
+      <span class="net-who">Александр Долгов</span>
+      <span class="net-brand">Холдинг 20×80 · ЧебурекМи · Laser Love</span>
       <span class="net-count">850+ точек</span>
     </div>
     <div class="net-row">
-      <img class="net-face" src="owners/sagalov.jpg" alt="" loading="lazy">
-      <span class="net-who"><a href="https://t.me/konstantinsagalov" target="_blank" rel="noopener">Константин Сагалов</a></span>
+      <img class="net-face" src="owners/sagalov.jpg" alt="Константин Сагалов" loading="lazy">
+      <span class="net-who">Константин Сагалов</span>
       <span class="net-brand">Суши Wok</span>
       <span class="net-count">700+ ресторанов</span>
     </div>
     <div class="net-row">
-      <img class="net-face" src="owners/tereshchenkov.jpg" alt="" loading="lazy">
-      <span class="net-who"><a href="https://t.me/LASERWAR_DIRECTOR" target="_blank" rel="noopener">Сергей Терещенков</a></span>
+      <img class="net-face" src="owners/tereshchenkov.jpg" alt="Сергей Терещенков" loading="lazy">
+      <span class="net-who">Сергей Терещенков</span>
       <span class="net-brand">LASERWAR · Avatar Arena</span>
       <span class="net-count">690+ франчайзи</span>
     </div>
     <div class="net-row">
-      <img class="net-face" src="owners/butorin.jpg" alt="" loading="lazy">
-      <span class="net-who"><a href="https://t.me/hant449" target="_blank" rel="noopener">Илья Буторин</a></span>
-      <span class="net-brand">МПР товары для дома</span>
+      <img class="net-face" src="faces/face_232.jpg" alt="Ринат Магдеев" loading="lazy">
+      <span class="net-who">Ринат Магдеев</span>
+      <span class="net-brand">Colizeum</span>
+      <span class="net-count">660+ киберарен</span>
+    </div>
+    <div class="net-row">
+      <img class="net-face" src="owners/butorin.jpg" alt="Илья Буторин" loading="lazy">
+      <span class="net-who">Илья Буторин</span>
+      <span class="net-brand">МПР — Магазин Постоянных Распродаж</span>
       <span class="net-count">500+ магазинов</span>
     </div>
     <div class="net-row">
-      <img class="net-face" src="owners/besedin.jpg" alt="" loading="lazy">
-      <span class="net-who"><a href="https://t.me/besedindmitry" target="_blank" rel="noopener">Дмитрий Беседин</a></span>
-      <span class="net-brand">Другие Миры</span>
+      <img class="net-face" src="owners/besedin.jpg" alt="Дмитрий Беседин" loading="lazy">
+      <span class="net-who">Дмитрий Беседин</span>
+      <span class="net-brand">Другие Миры (Another World)</span>
       <span class="net-count">350+ VR-арен</span>
     </div>
     <div class="net-row">
-      <img class="net-face" src="owners/nazarov.jpg" alt="" loading="lazy">
-      <span class="net-who"><a href="https://t.me/nazarovalexander" target="_blank" rel="noopener">Александр Назаров</a></span>
-      <span class="net-brand">MYBOX · Secret Kitchen</span>
+      <img class="net-face" src="owners/nazarov.jpg" alt="Александр Назаров" loading="lazy">
+      <span class="net-who">Александр Назаров</span>
+      <span class="net-brand">MYBOX · Secret Kitchen · DANJIRO</span>
       <span class="net-count">250+ точек</span>
     </div>
     <div class="net-row">
-      <img class="net-face" src="owners/sergeeva.jpg" alt="" loading="lazy">
-      <span class="net-who"><a href="https://t.me/multidasha" target="_blank" rel="noopener">Дарья Сергеева</a></span>
+      <img class="net-face" src="owners/sergeeva.jpg" alt="Дарья Сергеева" loading="lazy">
+      <span class="net-who">Дарья Сергеева</span>
       <span class="net-brand">Bambika-Club</span>
       <span class="net-count">220+ филиалов</span>
     </div>
     <div class="net-row">
-      <img class="net-face" src="owners/kazantseva.jpg" alt="" loading="lazy">
-      <span class="net-who"><a href="https://t.me/Preslife_Irina" target="_blank" rel="noopener">Ирина Казанцева</a></span>
-      <span class="net-brand">Preslife</span>
+      <img class="net-face" src="faces/face_014.jpg" alt="Юрий Белонощенко" loading="lazy">
+      <span class="net-who">Юрий Белонощенко</span>
+      <span class="net-brand">Бэби-клуб</span>
+      <span class="net-count">175+ центров</span>
+    </div>
+    <div class="net-row">
+      <img class="net-face" src="zaripov.jpg" alt="Артур Зарипов" loading="lazy">
+      <span class="net-who">Артур Зарипов</span>
+      <span class="net-brand">BIORISE — клиники IV-терапии</span>
+      <span class="net-count">160+ клиник</span>
+    </div>
+    <div class="net-row">
+      <img class="net-face" src="faces/face_093.jpg" alt="Светлана Яурова" loading="lazy">
+      <span class="net-who">Светлана Яурова</span>
+      <span class="net-brand">ФЦБ — Федеральный Центр Банкротства</span>
+      <span class="net-count">155+ офисов</span>
+    </div>
+    <div class="net-row">
+      <img class="net-face" src="owners/kazantseva.jpg" alt="Ирина Казанцева" loading="lazy">
+      <span class="net-who">Ирина Казанцева</span>
+      <span class="net-brand">Preslife — аппаратная косметология</span>
       <span class="net-count">120+ салонов</span>
     </div>
     <div class="net-row">
-      <img class="net-face" src="owners/kyrov.jpg" alt="" loading="lazy">
-      <span class="net-who"><a href="https://t.me/cheese_egor" target="_blank" rel="noopener">Егор Кыров</a></span>
+      <img class="net-face" src="owners/kyrov.jpg" alt="Егор Кыров" loading="lazy">
+      <span class="net-who">Егор Кыров</span>
       <span class="net-brand">Cheese Photo</span>
-      <span class="net-count">90+ фотосалонов</span>
+      <span class="net-count">115+ фотосалонов</span>
     </div>
-    <p class="net-more">И ещё около <b>250 сетей</b> — в среднем по 27 точек каждая.</p>
+    <div class="net-row">
+      <img class="net-face" src="faces/face_002.jpg" alt="Денис Селезнёв" loading="lazy">
+      <span class="net-who">Денис Селезнёв</span>
+      <span class="net-brand">Kaifa — доставка суши и роллов</span>
+      <span class="net-count">110+ точек</span>
+    </div>
+    <div class="net-row">
+      <img class="net-face" src="faces/face_183.jpg" alt="Мансур Сулейманов" loading="lazy">
+      <span class="net-who">Мансур Сулейманов</span>
+      <span class="net-brand">Monkey Grinder</span>
+      <span class="net-count">80+ кофеен</span>
+    </div>
+
+    <p class="net-more">И ещё более <b>250 франчайзинговых сетей</b> по всей России, СНГ и за рубежом.</p>
+
     <div class="managers">
       <h3>А также те, кто управляет крупнейшими сетями</h3>
+      <div class="mgr-grid">
       <div class="mgr-row">
-        <img src="owners/popova.jpg" alt="" loading="lazy">
-        <div><b><a href="https://t.me/Popova_Elena" target="_blank" rel="noopener">Елена Попова</a></b><span>Васильчуки Restaurant Group — одна из крупнейших ресторанных групп России</span></div>
+        <img src="faces/face_022.jpg" alt="Денис Блохин" loading="lazy">
+        <div><b>Денис Блохин</b><span>УК Junior Projects (Юниор, Русский балет, ЮниорКод) — руководитель УК, 800+ школ</span></div>
       </div>
       <div class="mgr-row">
-        <img src="owners/babaev.jpg" alt="" loading="lazy">
-        <div><b><a href="https://t.me/dmitriy_babaev" target="_blank" rel="noopener">Дмитрий Бабаев</a></b><span>FIT SERVICE — директор департамента корпоративных продаж</span></div>
+        <img src="faces/face_184.jpg" alt="Алексей Жилов" loading="lazy">
+        <div><b>Алексей Жилов</b><span>Чемпионика (ФК Зенит, БК ЦСКА, ШЕ Бивол) — руководитель отдела развития, 700+ точек</span></div>
       </div>
       <div class="mgr-row">
-        <img src="owners/kasianov.jpg" alt="" loading="lazy">
-        <div><b><a href="https://t.me/drkasianov" target="_blank" rel="noopener">Александр Касьянов</a></b><span>Додо Пицца — вырастил сеть с 3 до 1000 пиццерий в 16 странах</span></div>
+        <img src="owners/babaev.jpg" alt="Дмитрий Бабаев" loading="lazy">
+        <div><b>Дмитрий Бабаев</b><span>FIT SERVICE — директор департамента развития сети автосервисов, 330+ СТО</span></div>
       </div>
       <div class="mgr-row">
-        <img src="owners/kuplevatskiy.jpg" alt="" loading="lazy">
-        <div><b><a href="https://t.me/Danil_smm" target="_blank" rel="noopener">Данил Куплевацкий</a></b><span>OldBoy Barbershop — директор по развитию, 300 точек</span></div>
+        <img src="owners/kasianov.jpg" alt="Александр Касьянов" loading="lazy">
+        <div><b>Александр Касьянов</b><span>Додо Пицца — вырастил сеть с 3 до 1 000 пиццерий в 16 странах</span></div>
       </div>
       <div class="mgr-row">
-        <img src="owners/palashenko.jpg" alt="" loading="lazy">
-        <div><b><a href="https://t.me/SergeyPalashenko" target="_blank" rel="noopener">Сергей Палашенко</a></b><span>4hands — директор по развитию управляющей компании, 205 точек</span></div>
+        <img src="owners/kuplevatskiy.jpg" alt="Данил Куплевацкий" loading="lazy">
+        <div><b>Данил Куплевацкий</b><span>OldBoy Barbershop — директор по развитию, 300+ барбершопов</span></div>
+      </div>
+      <div class="mgr-row">
+        <img src="owners/palashenko.jpg" alt="Сергей Палашенко" loading="lazy">
+        <div><b>Сергей Палашенко</b><span>4hands — директор по развитию управляющей компании, 210+ студий</span></div>
+      </div>
+      <div class="mgr-row">
+        <img src="faces/face_025.jpg" alt="Андрей Кравцов" loading="lazy">
+        <div><b>Андрей Кравцов</b><span>ГК «РОББО» — коммерческий директор, член СД, 150+ клубов в 44 странах</span></div>
+      </div>
+      <div class="mgr-row">
+        <img src="faces/face_176.jpg" alt="Карина Михайлова" loading="lazy">
+        <div><b>Карина Михайлова</b><span>Subjoy (ex-Subway Россия) — директор по франчайзингу, 140+ ресторанов</span></div>
+      </div>
+      <div class="mgr-row">
+        <img src="owners/popova.jpg" alt="Елена Попова" loading="lazy">
+        <div><b>Елена Попова</b><span>Васильчуки Restaurant Group — одна из крупнейших ресторанных групп России</span></div>
+      </div>
       </div>
     </div>
-    <p class="brands">Среди участников также представители <b>Додо Пиццы</b>,
-       <b>Пятёрочки</b>, <b>Fix Price</b>.</p>
+
+    <p class="brands">Среди участников также основатели и руководители <b>Пятёрочки</b>, <b>Додо Пиццы</b>, <b>ГК «Инвеллект» (Coffee Like, Lifehacker Coffee, Hohoro)</b>, <b>Take &amp; Wake</b>, <b>CyberX</b>, <b>KDL</b>, <b>Ситилаб</b>, <b>Хлебник</b>, <b>Настоящая пекарня</b>, <b>Мята Lounge</b>, <b>MIUZ Diamonds</b>, <b>EnerGO</b>, <b>Здрасте</b>, <b>Старик Хинкалыч</b> и <b>Gagawa</b>.</p>
   </section>
 
   <h2>Кто внутри</h2>
@@ -312,7 +396,7 @@ footer{border-top:1px solid var(--line); padding:44px 0 60px; color:var(--muted)
     <div class="who-card">
       <span class="who-num">40%</span>
       <h3>Собственники сетей</h3>
-      <p>Владельцы франшиз от 10 до 1000+ точек. Те, кто принимает решения
+      <p>Владельцы франшиз от 10 до 5 000+ точек. Те, кто принимает решения
          и платит за результат.</p>
     </div>
     <div class="who-card">
@@ -330,15 +414,15 @@ footer{border-top:1px solid var(--line); padding:44px 0 60px; color:var(--muted)
   </section>
 
   <h2>Что происходит в сообществе</h2>
-  <p class="lead">За год — четыре офлайн-встречи в Сколково, первое ток-шоу
-     о франчайзинге, десятки вебинаров и экскурсии в действующие сети.</p>
+  <p class="lead">Регулярные офлайн-форумы «Масштаб», первое ток-шоу
+     о франчайзинге, десятки вебинаров и бизнес-туры в штаб-квартиры действующих сетей.</p>
 
   <section class="acts">
     <article class="act">
       <img src="event-1.jpg" alt="Масштаб в Сколково" loading="lazy">
       <div class="act-body">
-        <h3>«Масштаб» в Сколково</h3>
-        <p><span class="num">4 встречи</span> за год, <span class="num">19 спикеров</span>.
+        <h3>Форум «Масштаб»</h3>
+        <p><span class="num">5+ встреч</span>, десятки топовых спикеров.
            Владельцы сетей разбирают реальные цифры: что сработало, что нет
            и сколько это стоило.</p>
       </div>
@@ -349,14 +433,14 @@ footer{border-top:1px solid var(--line); padding:44px 0 60px; color:var(--muted)
         <h3>Первое ток-шоу о франчайзинге</h3>
         <p><span class="num">175 846 просмотров</span> на YouTube за год и
            <span class="num">716 часов</span> чистого просмотра. Ещё
-           <span class="num">210 000</span> просмотров рилсов в Instagram за квартал.</p>
+           <span class="num">210 000+</span> просмотров рилсов в Instagram за квартал.</p>
       </div>
     </article>
     <article class="act">
       <img src="event-4.jpg" alt="Вебинары сообщества" loading="lazy">
       <div class="act-body">
         <h3>Вебинары и разборы</h3>
-        <p><span class="num">40+ онлайн-встреч</span> за год. Между офлайнами
+        <p><span class="num">50+ онлайн-встреч</span>. Между офлайнами
            сообщество не замолкает: каждый, кому есть чем поделиться,
            получает свою сцену.</p>
       </div>
@@ -364,9 +448,9 @@ footer{border-top:1px solid var(--line); padding:44px 0 60px; color:var(--muted)
     <article class="act">
       <img src="excursion-fit.jpg" alt="Экскурсия в FIT SERVICE" loading="lazy">
       <div class="act-body">
-        <h3>Экскурсии в действующие сети</h3>
-        <p>Были в <span class="num">Додо Пицце</span> и <span class="num">Фитсервисе</span>,
-           договариваемся с Ростиксом. Не презентации, а живая операционка изнутри.</p>
+        <h3>Tour de Franch — экскурсии в сети</h3>
+        <p>Выезды в штаб-квартиры <span class="num">Додо Пиццы</span>, <span class="num">FIT SERVICE</span>,
+           <span class="num">Colizeum</span>, <span class="num">MYBOX</span> и других лидеров. Не презентации, а живая операционка изнутри.</p>
       </div>
     </article>
   </section>
@@ -375,48 +459,257 @@ footer{border-top:1px solid var(--line); padding:44px 0 60px; color:var(--muted)
     <h2>Мы не чат и не канал.<br>Мы сообщество.</h2>
     <p>Разница принципиальная. В канал подписываются, чтобы читать.
        В чат заходят, чтобы задать вопрос. В сообщество приходят, чтобы стать своим.</p>
-    <p>Поэтому статус проверенного подрядчика нельзя просто купить.
+    <p>Поэтому доверие резидентов нельзя просто купить.
        Можно оплатить продвижение — выступления, вебинары, публикации.
-       Но результат приносит не оплата, а год работы среди людей,
-       которые начинают вас узнавать.</p>
+       Но результат приносит не оплата, а системная работа среди людей,
+       которые начинают вас узнавать и рекомендовать.</p>
     <hr>
     <p class="strong">Если вы хотите получить результат от партнёрства с нашими резидентами —
        нужно стать частью сообщества, а не купить в нём рекламное место.</p>
   </section>
 
   <h2>Лица сообщества</h2>
-  <p class="lead">Каждый кружок — участник, который рассказал о себе в справочнике.
-     Наведите — увидите, кто это.</p>
+  <p class="lead">Более 200 реальных предпринимателей и топ-менеджеров — основатели сетей, директора по франчайзингу и эксперты рынка. Наведите, чтобы увидеть, кто это.</p>
 
   <section class="cloud" id="cloud">
-    <p class="cloud-loading">Загружаем участников…</p>
+    <div class="face"><img src="faces/face_074.jpg" alt="Tatiana Полторак" loading="lazy"><span class="tip"><b>Tatiana Полторак</b><span>Франчайзер · Краснодар</span></span></div>
+    <div class="face"><img src="faces/face_039.jpg" alt="Антон Игонин" loading="lazy"><span class="tip"><b>Антон Игонин</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_059.jpg" alt="Андрей Прокопенко" loading="lazy"><span class="tip"><b>Андрей Прокопенко</b><span>Франчайзер · Волгоград</span></span></div>
+    <div class="face"><img src="faces/face_143.jpg" alt="Vadim Popov" loading="lazy"><span class="tip"><b>Vadim Popov</b><span>Подрядчик · Челябинск</span></span></div>
+    <div class="face"><img src="faces/face_080.jpg" alt="Мария Степанова" loading="lazy"><span class="tip"><b>Мария Степанова</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_005.jpg" alt="Ярослав Осинцев" loading="lazy"><span class="tip"><b>Ярослав Осинцев</b><span>Подрядчик · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_032.jpg" alt="Иван Макаренко" loading="lazy"><span class="tip"><b>Иван Макаренко</b><span>Франчайзер · Краснодар</span></span></div>
+    <div class="face"><img src="faces/face_234.jpg" alt="Даниил Соцков" loading="lazy"><span class="tip"><b>Даниил Соцков</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_152.jpg" alt="Лана Понка" loading="lazy"><span class="tip"><b>Лана Понка</b><span>Сотрудник · Азов Ростовская область</span></span></div>
+    <div class="face"><img src="faces/face_100.jpg" alt="Жанна Новикова" loading="lazy"><span class="tip"><b>Жанна Новикова</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_063.jpg" alt="Евгений Данилов" loading="lazy"><span class="tip"><b>Евгений Данилов</b><span>Франчайзер · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_145.jpg" alt="Владимир Марьясов" loading="lazy"><span class="tip"><b>Владимир Марьясов</b><span>Франчайзер · Красноярск</span></span></div>
+    <div class="face"><img src="faces/face_183.jpg" alt="Мансур Сулейманов" loading="lazy"><span class="tip"><b>Мансур Сулейманов</b><span>Франчайзер · Пермь</span></span></div>
+    <div class="face"><img src="faces/face_248.jpg" alt="Рудольф Габуев" loading="lazy"><span class="tip"><b>Рудольф Габуев</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_140.jpg" alt="Александр Баканов" loading="lazy"><span class="tip"><b>Александр Баканов</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_091.jpg" alt="Женя Опутин" loading="lazy"><span class="tip"><b>Женя Опутин</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_072.jpg" alt="Валентина Клюшина" loading="lazy"><span class="tip"><b>Валентина Клюшина</b><span>Сотрудник · Магнитогорск</span></span></div>
+    <div class="face"><img src="faces/face_128.jpg" alt="Евгений Баканов" loading="lazy"><span class="tip"><b>Евгений Баканов</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_103.jpg" alt="Александр Мельников" loading="lazy"><span class="tip"><b>Александр Мельников</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_175.jpg" alt="Виталий Бугреев" loading="lazy"><span class="tip"><b>Виталий Бугреев</b><span>Сотрудник · Волгоград</span></span></div>
+    <div class="face"><img src="faces/face_202.jpg" alt="Ольга Брытчикова" loading="lazy"><span class="tip"><b>Ольга Брытчикова</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_092.jpg" alt="Аделина Сахапова" loading="lazy"><span class="tip"><b>Аделина Сахапова</b><span>Подрядчик · Казань</span></span></div>
+    <div class="face"><img src="faces/face_138.jpg" alt="Сергей Попович" loading="lazy"><span class="tip"><b>Сергей Попович</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_019.jpg" alt="Сергей Жамков" loading="lazy"><span class="tip"><b>Сергей Жамков</b><span>Подрядчик · Саратов</span></span></div>
+    <div class="face"><img src="faces/face_043.jpg" alt="Яна Сложеникина" loading="lazy"><span class="tip"><b>Яна Сложеникина</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_169.jpg" alt="Анастасия Столбова" loading="lazy"><span class="tip"><b>Анастасия Столбова</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_064.jpg" alt="Oleg Lukin" loading="lazy"><span class="tip"><b>Oleg Lukin</b><span>Подрядчик · Краснодар</span></span></div>
+    <div class="face"><img src="faces/face_230.jpg" alt="Dima Taruts" loading="lazy"><span class="tip"><b>Dima Taruts</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_029.jpg" alt="Елена Стефанова" loading="lazy"><span class="tip"><b>Елена Стефанова</b><span>Подрядчик · Екатеринбург</span></span></div>
+    <div class="face"><img src="faces/face_210.jpg" alt="Анна Щербакова" loading="lazy"><span class="tip"><b>Анна Щербакова</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_244.jpg" alt="Надежда Пичугина" loading="lazy"><span class="tip"><b>Надежда Пичугина</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_117.jpg" alt="Сарюна Зарбаева" loading="lazy"><span class="tip"><b>Сарюна Зарбаева</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_119.jpg" alt="Николай Михайлович" loading="lazy"><span class="tip"><b>Николай Михайлович</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_033.jpg" alt="Константин Васильев" loading="lazy"><span class="tip"><b>Константин Васильев</b><span>Сотрудник · Ижевск</span></span></div>
+    <div class="face"><img src="faces/face_144.jpg" alt="Vladimir Karakotov" loading="lazy"><span class="tip"><b>Vladimir Karakotov</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_026.jpg" alt="Ярослав Калюжный" loading="lazy"><span class="tip"><b>Ярослав Калюжный</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_120.jpg" alt="Александра Корбут" loading="lazy"><span class="tip"><b>Александра Корбут</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_090.jpg" alt="Александр Дмитриенко" loading="lazy"><span class="tip"><b>Александр Дмитриенко</b><span>Подрядчик · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_196.jpg" alt="Вячеслав Чусовитин" loading="lazy"><span class="tip"><b>Вячеслав Чусовитин</b><span>Франчайзер · Екатеринбург</span></span></div>
+    <div class="face"><img src="faces/face_220.jpg" alt="Ксения Прилуцкая" loading="lazy"><span class="tip"><b>Ксения Прилуцкая</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_224.jpg" alt="Ксения Киселева" loading="lazy"><span class="tip"><b>Ксения Киселева</b><span>Сотрудник · Ижевск</span></span></div>
+    <div class="face"><img src="faces/face_211.jpg" alt="Гульназ Габ" loading="lazy"><span class="tip"><b>Гульназ Габ</b><span>Сотрудник · Казань</span></span></div>
+    <div class="face"><img src="faces/face_177.jpg" alt="Андрей Сергеевич" loading="lazy"><span class="tip"><b>Андрей Сергеевич</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_098.jpg" alt="Александр Епишин" loading="lazy"><span class="tip"><b>Александр Епишин</b><span>Подрядчик · Пермь</span></span></div>
+    <div class="face"><img src="faces/face_009.jpg" alt="Ольга Золотухина" loading="lazy"><span class="tip"><b>Ольга Золотухина</b><span>Подрядчик · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_158.jpg" alt="Олеся Рахимова" loading="lazy"><span class="tip"><b>Олеся Рахимова</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_194.jpg" alt="Danil Light" loading="lazy"><span class="tip"><b>Danil Light</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_154.jpg" alt="Дмитрий Кукатов" loading="lazy"><span class="tip"><b>Дмитрий Кукатов</b><span>Франчайзер · Волгодонск</span></span></div>
+    <div class="face"><img src="faces/face_181.jpg" alt="Анастасия Земляная" loading="lazy"><span class="tip"><b>Анастасия Земляная</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_015.jpg" alt="Диана Голивец" loading="lazy"><span class="tip"><b>Диана Голивец</b><span>Подрядчик · Казань</span></span></div>
+    <div class="face"><img src="faces/face_104.jpg" alt="Ольга Дахина" loading="lazy"><span class="tip"><b>Ольга Дахина</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_180.jpg" alt="Александра Пономарёва" loading="lazy"><span class="tip"><b>Александра Пономарёва</b><span>Сотрудник · Симферополь</span></span></div>
+    <div class="face"><img src="faces/face_086.jpg" alt="Дмитрий Бинэ" loading="lazy"><span class="tip"><b>Дмитрий Бинэ</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_218.jpg" alt="Дмитрий Носов" loading="lazy"><span class="tip"><b>Дмитрий Носов</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_041.jpg" alt="Алексей Пицца" loading="lazy"><span class="tip"><b>Алексей Пицца</b><span>Франчайзер · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_133.jpg" alt="Дарья Киселева" loading="lazy"><span class="tip"><b>Дарья Киселева</b><span>Подрядчик · Уфа</span></span></div>
+    <div class="face"><img src="faces/face_242.jpg" alt="Егор Куликов" loading="lazy"><span class="tip"><b>Егор Куликов</b><span>Сотрудник · Нижний Новгород, Москва</span></span></div>
+    <div class="face"><img src="faces/face_046.jpg" alt="Мария |Автоматизация" loading="lazy"><span class="tip"><b>Мария |Автоматизация</b><span>Подрядчик · Екатеринбург</span></span></div>
+    <div class="face"><img src="faces/face_016.jpg" alt="Кирилл Скотников" loading="lazy"><span class="tip"><b>Кирилл Скотников</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_146.jpg" alt="Артур Валеев" loading="lazy"><span class="tip"><b>Артур Валеев</b><span>Франчайзер · Уфа</span></span></div>
+    <div class="face"><img src="faces/face_142.jpg" alt="Анастасия Тёркина" loading="lazy"><span class="tip"><b>Анастасия Тёркина</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_013.jpg" alt="Артём Жеребцов" loading="lazy"><span class="tip"><b>Артём Жеребцов</b><span>Сотрудник · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_161.jpg" alt="Маргарита Сайты" loading="lazy"><span class="tip"><b>Маргарита Сайты</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_240.jpg" alt="Екатерина Газдиева" loading="lazy"><span class="tip"><b>Екатерина Газдиева</b><span>Франчайзер · Новороссийск</span></span></div>
+    <div class="face"><img src="faces/face_042.jpg" alt="Илья Буторин" loading="lazy"><span class="tip"><b>Илья Буторин</b><span>Франчайзер · Екатеринбург</span></span></div>
+    <div class="face"><img src="faces/face_068.jpg" alt="Анна Харитонова" loading="lazy"><span class="tip"><b>Анна Харитонова</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_141.jpg" alt="Эдуард Миллер" loading="lazy"><span class="tip"><b>Эдуард Миллер</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_008.jpg" alt="Евгения Харламова" loading="lazy"><span class="tip"><b>Евгения Харламова</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_225.jpg" alt="Павел Тураев" loading="lazy"><span class="tip"><b>Павел Тураев</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_160.jpg" alt="CHERNiCO Мария" loading="lazy"><span class="tip"><b>CHERNiCO Мария</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_229.jpg" alt="Анастасия П" loading="lazy"><span class="tip"><b>Анастасия П</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_102.jpg" alt="Александр Прадед" loading="lazy"><span class="tip"><b>Александр Прадед</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_247.jpg" alt="Алсу Пуст" loading="lazy"><span class="tip"><b>Алсу Пуст</b><span>Сотрудник · Тюмень</span></span></div>
+    <div class="face"><img src="faces/face_030.jpg" alt="Константин Стяжкин" loading="lazy"><span class="tip"><b>Константин Стяжкин</b><span>Франчайзер · Ижевск</span></span></div>
+    <div class="face"><img src="faces/face_174.jpg" alt="Антон Васильев" loading="lazy"><span class="tip"><b>Антон Васильев</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_237.jpg" alt="Агнесса Шаймарданова" loading="lazy"><span class="tip"><b>Агнесса Шаймарданова</b><span>Сотрудник · Казань</span></span></div>
+    <div class="face"><img src="faces/face_227.jpg" alt="Dmitry Saov" loading="lazy"><span class="tip"><b>Dmitry Saov</b><span>Сотрудник · Измир, Турция</span></span></div>
+    <div class="face"><img src="faces/face_172.jpg" alt="Виктория Лившиц" loading="lazy"><span class="tip"><b>Виктория Лившиц</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_060.jpg" alt="Dmitriy Zemlyakov" loading="lazy"><span class="tip"><b>Dmitriy Zemlyakov</b><span>Подрядчик · Челябинск</span></span></div>
+    <div class="face"><img src="faces/face_054.jpg" alt="Натали Тремасова" loading="lazy"><span class="tip"><b>Натали Тремасова</b><span>Подрядчик · Уфа/Барселона</span></span></div>
+    <div class="face"><img src="faces/face_164.jpg" alt="Aртур МОЕ" loading="lazy"><span class="tip"><b>Aртур МОЕ</b><span>Сотрудник · Уфа</span></span></div>
+    <div class="face"><img src="faces/face_215.jpg" alt="Никита Акимов" loading="lazy"><span class="tip"><b>Никита Акимов</b><span>Подрядчик · Калуга</span></span></div>
+    <div class="face"><img src="faces/face_231.jpg" alt="Александра Бедулина" loading="lazy"><span class="tip"><b>Александра Бедулина</b><span>Подрядчик · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_025.jpg" alt="Андрей Кравцов" loading="lazy"><span class="tip"><b>Андрей Кравцов</b><span>Франчайзер · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_198.jpg" alt="Lena Furman" loading="lazy"><span class="tip"><b>Lena Furman</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_115.jpg" alt="Алена Фарина" loading="lazy"><span class="tip"><b>Алена Фарина</b><span>Подрядчик · Дубай</span></span></div>
+    <div class="face"><img src="faces/face_048.jpg" alt="ФАРИД ШАБАЕВ" loading="lazy"><span class="tip"><b>ФАРИД ШАБАЕВ</b><span>Франчайзер · Казань</span></span></div>
+    <div class="face"><img src="faces/face_044.jpg" alt="Арюна Дашиева" loading="lazy"><span class="tip"><b>Арюна Дашиева</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_082.jpg" alt="Зина Мизиковская" loading="lazy"><span class="tip"><b>Зина Мизиковская</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_012.jpg" alt="Полина |" loading="lazy"><span class="tip"><b>Полина |</b><span>Подрядчик · Нижний Тагил</span></span></div>
+    <div class="face"><img src="faces/face_035.jpg" alt="Андрей Вершинин" loading="lazy"><span class="tip"><b>Андрей Вершинин</b><span>Франчайзер · Волгоград</span></span></div>
+    <div class="face"><img src="faces/face_003.jpg" alt="Екатерина Кабанова" loading="lazy"><span class="tip"><b>Екатерина Кабанова</b><span>Подрядчик · Владимир</span></span></div>
+    <div class="face"><img src="faces/face_056.jpg" alt="Зарина Яхина" loading="lazy"><span class="tip"><b>Зарина Яхина</b><span>Подрядчик · Казань</span></span></div>
+    <div class="face"><img src="faces/face_073.jpg" alt="Надежда Евсеева" loading="lazy"><span class="tip"><b>Надежда Евсеева</b><span>Франчайзер · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_239.jpg" alt="Natalya Basan" loading="lazy"><span class="tip"><b>Natalya Basan</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_049.jpg" alt="Михаил Шадрин" loading="lazy"><span class="tip"><b>Михаил Шадрин</b><span>Подрядчик · Ижевск</span></span></div>
+    <div class="face"><img src="faces/face_058.jpg" alt="Vladimir Astа" loading="lazy"><span class="tip"><b>Vladimir Astа</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_176.jpg" alt="Карина Михайлова" loading="lazy"><span class="tip"><b>Карина Михайлова</b><span>Сотрудник · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_001.jpg" alt="Семен Сарапулов" loading="lazy"><span class="tip"><b>Семен Сарапулов</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_014.jpg" alt="Юрий Белонощенко" loading="lazy"><span class="tip"><b>Юрий Белонощенко</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_034.jpg" alt="Павел Сентяков" loading="lazy"><span class="tip"><b>Павел Сентяков</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_178.jpg" alt="Ольга Барабонина" loading="lazy"><span class="tip"><b>Ольга Барабонина</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_124.jpg" alt="Аркадий Винокуров" loading="lazy"><span class="tip"><b>Аркадий Винокуров</b><span>Подрядчик · Екатеринбург</span></span></div>
+    <div class="face"><img src="faces/face_214.jpg" alt="Ксения Омельченко" loading="lazy"><span class="tip"><b>Ксения Омельченко</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_200.jpg" alt="Станислав Лотарев" loading="lazy"><span class="tip"><b>Станислав Лотарев</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_022.jpg" alt="Денис Блохин" loading="lazy"><span class="tip"><b>Денис Блохин</b><span>Подрядчик · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_121.jpg" alt="Кирилл Дутов" loading="lazy"><span class="tip"><b>Кирилл Дутов</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_182.jpg" alt="Дмитрий Бертов" loading="lazy"><span class="tip"><b>Дмитрий Бертов</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_084.jpg" alt="Ольга Комаровская" loading="lazy"><span class="tip"><b>Ольга Комаровская</b><span>Подрядчик · Самара</span></span></div>
+    <div class="face"><img src="faces/face_216.jpg" alt="Антон Власов" loading="lazy"><span class="tip"><b>Антон Власов</b><span>Сотрудник · Новороссийск</span></span></div>
+    <div class="face"><img src="faces/face_129.jpg" alt="Алексей Лобанов" loading="lazy"><span class="tip"><b>Алексей Лобанов</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_078.jpg" alt="Валерия Крамаренко" loading="lazy"><span class="tip"><b>Валерия Крамаренко</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_233.jpg" alt="Артур Демидов" loading="lazy"><span class="tip"><b>Артур Демидов</b><span>Франчайзер · Белград</span></span></div>
+    <div class="face"><img src="faces/face_116.jpg" alt="Малкина Татьяна" loading="lazy"><span class="tip"><b>Малкина Татьяна</b><span>Подрядчик · Екатеринбург</span></span></div>
+    <div class="face"><img src="faces/face_153.jpg" alt="Руслан Гайнуллин" loading="lazy"><span class="tip"><b>Руслан Гайнуллин</b><span>Франчайзер · Волгодонск</span></span></div>
+    <div class="face"><img src="faces/face_085.jpg" alt="Якунин Алексей" loading="lazy"><span class="tip"><b>Якунин Алексей</b><span>Франчайзер · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_253.jpg" alt="Илюза Каримова" loading="lazy"><span class="tip"><b>Илюза Каримова</b><span>Сотрудник · Казань</span></span></div>
+    <div class="face"><img src="faces/face_188.jpg" alt="Sergey Boytsov" loading="lazy"><span class="tip"><b>Sergey Boytsov</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_127.jpg" alt="Renat Sagadeev" loading="lazy"><span class="tip"><b>Renat Sagadeev</b><span>Сотрудник · Пафос</span></span></div>
+    <div class="face"><img src="faces/face_112.jpg" alt="Наталья Стрешкина" loading="lazy"><span class="tip"><b>Наталья Стрешкина</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_151.jpg" alt="Дмитрий Бабаев" loading="lazy"><span class="tip"><b>Дмитрий Бабаев</b><span>Сотрудник · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_223.jpg" alt="Евгения Симонова" loading="lazy"><span class="tip"><b>Евгения Симонова</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_076.jpg" alt="Александр Корнилов" loading="lazy"><span class="tip"><b>Александр Корнилов</b><span>Франчайзер · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_088.jpg" alt="Anton Evlukhin" loading="lazy"><span class="tip"><b>Anton Evlukhin</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_155.jpg" alt="Анастасия Суханова" loading="lazy"><span class="tip"><b>Анастасия Суханова</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_070.jpg" alt="Валерий Старостин" loading="lazy"><span class="tip"><b>Валерий Старостин</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_171.jpg" alt="Дмитрий Рябинкин" loading="lazy"><span class="tip"><b>Дмитрий Рябинкин</b><span>Сотрудник · Нижний Новгород, Москва</span></span></div>
+    <div class="face"><img src="faces/face_228.jpg" alt="Nura 🖇️" loading="lazy"><span class="tip"><b>Nura 🖇️</b><span>Сотрудник · Астана</span></span></div>
+    <div class="face"><img src="faces/face_107.jpg" alt="Наталья Кузичева" loading="lazy"><span class="tip"><b>Наталья Кузичева</b><span>Франчайзер · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_101.jpg" alt="Игорь Дербенев" loading="lazy"><span class="tip"><b>Игорь Дербенев</b><span>Подрядчик · Екатеринбург</span></span></div>
+    <div class="face"><img src="faces/face_148.jpg" alt="Вадим Вадимов" loading="lazy"><span class="tip"><b>Вадим Вадимов</b><span>Подрядчик · Казань</span></span></div>
+    <div class="face"><img src="faces/face_055.jpg" alt="Евгений Вершинин" loading="lazy"><span class="tip"><b>Евгений Вершинин</b><span>Подрядчик · Казань</span></span></div>
+    <div class="face"><img src="faces/face_069.jpg" alt="Елизавета Роменская" loading="lazy"><span class="tip"><b>Елизавета Роменская</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_125.jpg" alt="Dmitry Kuimov" loading="lazy"><span class="tip"><b>Dmitry Kuimov</b><span>Подрядчик · Бангалор, Индия</span></span></div>
+    <div class="face"><img src="faces/face_217.jpg" alt="Алексей Кульнев" loading="lazy"><span class="tip"><b>Алексей Кульнев</b><span>Подрядчик · Ростов-на-Дону</span></span></div>
+    <div class="face"><img src="faces/face_185.jpg" alt="Кирилл Бельский" loading="lazy"><span class="tip"><b>Кирилл Бельский</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_191.jpg" alt="Дмитрий |" loading="lazy"><span class="tip"><b>Дмитрий |</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_252.jpg" alt="Dinr Dinr" loading="lazy"><span class="tip"><b>Dinr Dinr</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_024.jpg" alt="Владислав Слащев" loading="lazy"><span class="tip"><b>Владислав Слащев</b><span>Франчайзер · Пермь</span></span></div>
+    <div class="face"><img src="faces/face_219.jpg" alt="Аля К" loading="lazy"><span class="tip"><b>Аля К</b><span>Сотрудник · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_190.jpg" alt="Александр Коновалов" loading="lazy"><span class="tip"><b>Александр Коновалов</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_093.jpg" alt="Светлана Яурова" loading="lazy"><span class="tip"><b>Светлана Яурова</b><span>Франчайзер · Симферополь</span></span></div>
+    <div class="face"><img src="faces/face_007.jpg" alt="Игорь Анфалов" loading="lazy"><span class="tip"><b>Игорь Анфалов</b><span>Подрядчик · Ижевск</span></span></div>
+    <div class="face"><img src="faces/face_018.jpg" alt="Тимур Шарафутдинов" loading="lazy"><span class="tip"><b>Тимур Шарафутдинов</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_083.jpg" alt="Елена Елена" loading="lazy"><span class="tip"><b>Елена Елена</b><span>Франчайзер · Ярославль</span></span></div>
+    <div class="face"><img src="faces/face_113.jpg" alt="Наиля Сорокина" loading="lazy"><span class="tip"><b>Наиля Сорокина</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_045.jpg" alt="Роман Сафоненко" loading="lazy"><span class="tip"><b>Роман Сафоненко</b><span>Подрядчик · Краснодар</span></span></div>
+    <div class="face"><img src="faces/face_149.jpg" alt="Антон Ринейский" loading="lazy"><span class="tip"><b>Антон Ринейский</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_089.jpg" alt="Кейт Семёнова" loading="lazy"><span class="tip"><b>Кейт Семёнова</b><span>Подрядчик · Koh Phangan</span></span></div>
+    <div class="face"><img src="faces/face_096.jpg" alt="Vasily Lu" loading="lazy"><span class="tip"><b>Vasily Lu</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_122.jpg" alt="Vera Pavlova" loading="lazy"><span class="tip"><b>Vera Pavlova</b><span>Франчайзер · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_095.jpg" alt="Наталья Бычкова" loading="lazy"><span class="tip"><b>Наталья Бычкова</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_081.jpg" alt="Виктор Горбушин" loading="lazy"><span class="tip"><b>Виктор Горбушин</b><span>Подрядчик · Казань</span></span></div>
+    <div class="face"><img src="faces/face_002.jpg" alt="Денис Селезнёв" loading="lazy"><span class="tip"><b>Денис Селезнёв</b><span>Франчайзер · Пермь</span></span></div>
+    <div class="face"><img src="faces/face_075.jpg" alt="Матвей Борисов" loading="lazy"><span class="tip"><b>Матвей Борисов</b><span>Франчайзер · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_077.jpg" alt="Ирина Блохина" loading="lazy"><span class="tip"><b>Ирина Блохина</b><span>Подрядчик · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_123.jpg" alt="Ксения Науманн" loading="lazy"><span class="tip"><b>Ксения Науманн</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_232.jpg" alt="Ринат Магдеев" loading="lazy"><span class="tip"><b>Ринат Магдеев</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_052.jpg" alt="Вадим Пштыка" loading="lazy"><span class="tip"><b>Вадим Пштыка</b><span>Франчайзер · Калининград</span></span></div>
+    <div class="face"><img src="faces/face_027.jpg" alt="Валерия Кучерова" loading="lazy"><span class="tip"><b>Валерия Кучерова</b><span>Франчайзер · Саратов</span></span></div>
+    <div class="face"><img src="faces/face_057.jpg" alt="Алёна Овчинникова" loading="lazy"><span class="tip"><b>Алёна Овчинникова</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_209.jpg" alt="Денис Кузнецов" loading="lazy"><span class="tip"><b>Денис Кузнецов</b><span>Франчайзер · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_065.jpg" alt="Ирина Бабинцева" loading="lazy"><span class="tip"><b>Ирина Бабинцева</b><span>Подрядчик · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_099.jpg" alt="Кирилл Катаев" loading="lazy"><span class="tip"><b>Кирилл Катаев</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_205.jpg" alt="Патентное Бюро" loading="lazy"><span class="tip"><b>Патентное Бюро</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_010.jpg" alt="Александр Касьянов" loading="lazy"><span class="tip"><b>Александр Касьянов</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_053.jpg" alt="Трубникова Маргарита" loading="lazy"><span class="tip"><b>Трубникова Маргарита</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_221.jpg" alt="СЕРГЕЙ Мингереш" loading="lazy"><span class="tip"><b>СЕРГЕЙ Мингереш</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_047.jpg" alt="Николай Ким" loading="lazy"><span class="tip"><b>Николай Ким</b><span>Франчайзер · Красноярск</span></span></div>
+    <div class="face"><img src="faces/face_208.jpg" alt="Ирина Иванова" loading="lazy"><span class="tip"><b>Ирина Иванова</b><span>Сотрудник · Иркутск</span></span></div>
+    <div class="face"><img src="faces/face_226.jpg" alt="Инна Лис" loading="lazy"><span class="tip"><b>Инна Лис</b><span>Франчайзер · Казань</span></span></div>
+    <div class="face"><img src="faces/face_241.jpg" alt="Алина Липчанская" loading="lazy"><span class="tip"><b>Алина Липчанская</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_238.jpg" alt="Сергей Кербер" loading="lazy"><span class="tip"><b>Сергей Кербер</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_222.jpg" alt="Диннур Бадрутдинов" loading="lazy"><span class="tip"><b>Диннур Бадрутдинов</b><span>Подрядчик · Казань</span></span></div>
+    <div class="face"><img src="faces/face_028.jpg" alt="Anton Romanov" loading="lazy"><span class="tip"><b>Anton Romanov</b><span>Франчайзер · Екатеринбург</span></span></div>
+    <div class="face"><img src="faces/face_097.jpg" alt="Андрей Серебряков" loading="lazy"><span class="tip"><b>Андрей Серебряков</b><span>Подрядчик · Пермь</span></span></div>
+    <div class="face"><img src="faces/face_040.jpg" alt="Полина Дорошенко" loading="lazy"><span class="tip"><b>Полина Дорошенко</b><span>Франчайзер · Новосибирск</span></span></div>
+    <div class="face"><img src="faces/face_147.jpg" alt="Gleb Khodykin" loading="lazy"><span class="tip"><b>Gleb Khodykin</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_061.jpg" alt="Регина 🔺" loading="lazy"><span class="tip"><b>Регина 🔺</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_235.jpg" alt="Maxim Trutnev" loading="lazy"><span class="tip"><b>Maxim Trutnev</b><span>Сотрудник · Оренбург</span></span></div>
+    <div class="face"><img src="faces/face_017.jpg" alt="Евгений Овчинник" loading="lazy"><span class="tip"><b>Евгений Овчинник</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_021.jpg" alt="Анастасия Панчук" loading="lazy"><span class="tip"><b>Анастасия Панчук</b><span>Подрядчик · Санкт-Петербург</span></span></div>
+    <div class="face"><img src="faces/face_111.jpg" alt="Сергей Коченевских" loading="lazy"><span class="tip"><b>Сергей Коченевских</b><span>Подрядчик · Пермь</span></span></div>
+    <div class="face"><img src="faces/face_118.jpg" alt="Илья Сидляренко" loading="lazy"><span class="tip"><b>Илья Сидляренко</b><span>Франчайзер · Сочи</span></span></div>
+    <div class="face"><img src="faces/face_197.jpg" alt="Марат Хамидуллов" loading="lazy"><span class="tip"><b>Марат Хамидуллов</b><span>Подрядчик · Казань</span></span></div>
+    <div class="face"><img src="faces/face_184.jpg" alt="Алексей Жилов" loading="lazy"><span class="tip"><b>Алексей Жилов</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_137.jpg" alt="Almaz Akhmetov" loading="lazy"><span class="tip"><b>Almaz Akhmetov</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_179.jpg" alt="Фёдор Заболотский" loading="lazy"><span class="tip"><b>Фёдор Заболотский</b><span>Франчайзер · Пермь</span></span></div>
+    <div class="face"><img src="faces/face_079.jpg" alt="Марьяна UIS" loading="lazy"><span class="tip"><b>Марьяна UIS</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_193.jpg" alt="Андрей Балаев" loading="lazy"><span class="tip"><b>Андрей Балаев</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_207.jpg" alt="Отец Весны" loading="lazy"><span class="tip"><b>Отец Весны</b><span>Франчайзер · Воронеж</span></span></div>
+    <div class="face"><img src="faces/face_203.jpg" alt="Михаил Осташев" loading="lazy"><span class="tip"><b>Михаил Осташев</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_236.jpg" alt="Рустем✨ Манн" loading="lazy"><span class="tip"><b>Рустем✨ Манн</b><span>Сотрудник · Казань</span></span></div>
+    <div class="face"><img src="faces/face_163.jpg" alt="Иван Оконовенко" loading="lazy"><span class="tip"><b>Иван Оконовенко</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_159.jpg" alt="Мария Мартыхина" loading="lazy"><span class="tip"><b>Мария Мартыхина</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_186.jpg" alt="Alexander Frolov" loading="lazy"><span class="tip"><b>Alexander Frolov</b><span>Франчайзер · Воронеж</span></span></div>
+    <div class="face"><img src="faces/face_071.jpg" alt="Мария Медведева" loading="lazy"><span class="tip"><b>Мария Медведева</b><span>Подрядчик · Нижний Новгород, Москва</span></span></div>
+    <div class="face"><img src="faces/face_139.jpg" alt="Дарья Фортунатова" loading="lazy"><span class="tip"><b>Дарья Фортунатова</b><span>Сотрудник · Москва</span></span></div>
+    <div class="face"><img src="faces/face_192.jpg" alt="Galina Gracheva" loading="lazy"><span class="tip"><b>Galina Gracheva</b><span>Подрядчик · Самара</span></span></div>
+    <div class="face"><img src="faces/face_036.jpg" alt="Анастасия Мансурова" loading="lazy"><span class="tip"><b>Анастасия Мансурова</b><span>Подрядчик · Нижний Новгород, Москва</span></span></div>
+    <div class="face"><img src="faces/face_094.jpg" alt="Руслан Бареев" loading="lazy"><span class="tip"><b>Руслан Бареев</b><span>Франчайзер · Сочи</span></span></div>
+    <div class="face"><img src="faces/face_108.jpg" alt="Анастасия Афанасьева" loading="lazy"><span class="tip"><b>Анастасия Афанасьева</b><span>Сотрудник · Краснодар</span></span></div>
+    <div class="face"><img src="faces/face_249.jpg" alt="Nikita Bredikhin" loading="lazy"><span class="tip"><b>Nikita Bredikhin</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_167.jpg" alt="Айнур Тагиров" loading="lazy"><span class="tip"><b>Айнур Тагиров</b><span>Франчайзер · Казань</span></span></div>
+    <div class="face"><img src="faces/face_011.jpg" alt="Иван Суворов" loading="lazy"><span class="tip"><b>Иван Суворов</b><span>Подрядчик · Ижевск</span></span></div>
+    <div class="face"><img src="faces/face_213.jpg" alt="Илез Курскиев" loading="lazy"><span class="tip"><b>Илез Курскиев</b><span>Подрядчик · Москва</span></span></div>
+    <div class="face"><img src="faces/face_050.jpg" alt="Екатерина Замаратских" loading="lazy"><span class="tip"><b>Екатерина Замаратских</b><span>Франчайзер · Москва</span></span></div>
+    <div class="face"><img src="faces/face_156.jpg" alt="Надежда Тищук" loading="lazy"><span class="tip"><b>Надежда Тищук</b><span>Подрядчик · Москва</span></span></div>
   </section>
 
   <h2>Чат живёт каждый день</h2>
   <div class="stats-row">
     <div class="stats-text">
       <p>Сообщество — это не лента, которую листают. Это разговор, который
-         не прекращается: за год участники написали <b>10 415 сообщений</b>,
-         и <b>419 человек</b> хотя бы раз вступали в обсуждение.</p>
-      <p>Каждый третий участник пишет сам — для чата на полторы тысячи человек
-         это высокая вовлечённость. Обычно в таких сообществах молчат почти все.</p>
+         не прекращается: участники пишут тысячи сообщений, делятся реальной
+         экономикой точек, контактами и проверенными решениями.</p>
+      <p>Каждый третий участник активно участвует в обсуждениях — для закрытого
+         профессионального сообщества на полторы тысячи человек это высокая вовлечённость.</p>
       <ul class="stats-list">
-        <li><b>1411</b> участников, и число растёт каждую неделю</li>
-        <li><b>403</b> человека читают чат за неделю</li>
-        <li><b>17 600</b> сообщений за всё время</li>
+        <li><b>1 500+</b> участников, и число растёт каждую неделю</li>
+        <li><b>400+</b> человек читают и пишут в чат каждую неделю</li>
+        <li><b>20 000+</b> сообщений по делу за всё время</li>
       </ul>
     </div>
     <img class="stats-img" src="chat-stats.png"
          alt="Статистика Telegram-группы сообщества" loading="lazy">
   </div>
 
-  <section class="cta">
-    <h2>Познакомьтесь с участниками</h2>
-    <p>217 профилей: кто чем занимается, из какого города, что ищет.
-       Открытый справочник сообщества.</p>
-    <div class="btns">
-      <a class="btn" href="info.html">Открыть справочник →</a>
-      <a class="btn ghost" href="contractor.html">Стать проверенным подрядчиком</a>
+  <section class="founder-cta">
+    <img class="founder-photo" src="sarapulov-founder.jpg" alt="Семён Сарапулов — основатель сообщества «Франчайзинг по-русски»">
+    <div>
+      <p class="founder-role">Основатель сообщества</p>
+      <h2>Семён Сарапулов</h2>
+      <p>Построил франшизу ZOLTOR до 356 офисов и продал ГК «Самолёт». Автор книги «Франчайзинг по-русски». По вопросам партнёрства с сообществом, интеграций и совместных проектов — пишите напрямую.</p>
+      <div class="btns">
+        <a class="btn" href="https://t.me/frguru" target="_blank" rel="noopener">Написать по партнёрству (@frguru)</a>
+        <a class="btn ghost" href="founder.html">Подробнее об основателе →</a>
+      </div>
     </div>
   </section>
 
@@ -431,20 +724,21 @@ footer{border-top:1px solid var(--line); padding:44px 0 60px; color:var(--muted)
         <h4>Сообщество</h4>
         <a href="index.html">Главная</a>
         <a href="about.html">О нас</a>
-        <a href="info.html">Справочник участников</a>
-        <a href="blog.html">Блог</a><a href="oferta.html">Оферта</a>
+        <a href="founder.html">Основатель</a>
+        <a href="blog.html">Блог</a>
+        <a href="oferta.html">Оферта</a>
       </div>
       <div class="foot-col">
         <h4>Участие</h4>
         <a href="resident.html">Резидент сообщества</a>
         <a href="contractor.html">Проверенный подрядчик</a>
-        <a href="subscribe.html">Подписка</a><a href="masshtab.html">Масштаб</a>
-        
+        <a href="subscribe.html">Подписка</a>
+        <a href="masshtab.html">Масштаб</a>
       </div>
       <div class="foot-col">
         <h4>Связаться</h4>
+        <a href="https://t.me/frguru" target="_blank">Партнёрство: @frguru</a>
         <a href="https://t.me/franchru" target="_blank">Telegram-сообщество</a>
-        <a href="https://t.me/Yes_Yasya" target="_blank">@Yes_Yasya</a>
         <a href="https://www.youtube.com/@rusfranch/shorts" target="_blank">YouTube</a>
         <a href="https://www.instagram.com/rus.franch/" target="_blank">Instagram</a>
       </div>
@@ -464,48 +758,6 @@ addEventListener('scroll', () => {
 });
 document.querySelectorAll('.nav a').forEach(a =>
   a.onclick = () => document.getElementById('nav').classList.remove('open'));
-</script>
-
-<script>
-// Лица берём из того же справочника, что и страница участников:
-// добавится человек в мини-апп — появится и здесь, без правки кода.
-const SB_URL = 'https://ylqtmlrwdiqgvovvqakn.supabase.co';
-const SB_KEY = 'sb_publishable_SYuxoupI6mQBCq4Sx5qEDg_hNoRXN4x';
-
-(async () => {
-  const box = document.getElementById('cloud');
-  try {
-    const r = await fetch(`${SB_URL}/rest/v1/cards?select=first_name,last_name,avatar,tg_username,type,city&limit=500`,
-      {headers: {apikey: SB_KEY, Authorization: `Bearer ${SB_KEY}`}});
-    if (!r.ok) throw new Error(r.status);
-    const people = (await r.json()).filter(p => p.avatar);
-
-    // перемешиваем, чтобы порядок не выглядел списком
-    for (let i = people.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [people[i], people[j]] = [people[j], people[i]];
-    }
-
-    const esc = s => (s || '').replace(/[&<>"]/g, m =>
-      ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-
-    box.innerHTML = people.map(p => {
-      // имя берём в два слова: у многих в фамилию вписан род занятий
-      const name = [p.first_name, p.last_name].filter(Boolean).join(' ')
-        .split(/\s+/).slice(0, 2).join(' ');
-      const sub = [p.type, p.city].filter(Boolean).join(' · ');
-      const href = p.tg_username ? `https://t.me/${esc(p.tg_username)}` : '#';
-      return `<a href="${href}" target="_blank" rel="noopener" title="${esc(name)}">
-        <img src="${esc(p.avatar)}" alt="" loading="lazy"
-             onerror="this.parentElement.remove()">
-        <span class="tip"><b>${esc(name)}</b>${sub ? `<span>${esc(sub)}</span>` : ''}</span>
-      </a>`;
-    }).join('');
-  } catch (e) {
-    box.innerHTML = '<p class="cloud-loading">Участники сейчас недоступны — загляните чуть позже.</p>';
-    console.error('не загрузились лица:', e);
-  }
-})();
 </script>
 </body>
 </html>
