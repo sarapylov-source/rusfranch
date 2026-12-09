@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /schedule-preview.html
+Disallow: /schedule-day1.html
+Disallow: /webinars-preview.html
+Disallow: /webinars-block.html
+Disallow: /live.html
+
+Host: https://www.frgu.ru
+Sitemap: https://www.frgu.ru/sitemap.xml
