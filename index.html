@@ -231,11 +231,30 @@ a{color:inherit;text-decoration:none}
 .fade-in{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
 .fade-in.visible{opacity:1;transform:translateY(0)}
 </style>
+<style id="frgu-unified-footer-css">
+.frgu-footer{background:#0D0D0D;color:#fff;padding:60px 32px 44px;margin-top:48px;font-family:'Onest',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6}
+.frgu-footer a{color:inherit;text-decoration:none;transition:color .2s}
+.frgu-footer-inner{max-width:1200px;margin:0 auto}
+.frgu-footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1.1fr 1fr;gap:36px;margin-bottom:40px}
+.frgu-footer-brand{font-family:'Unbounded',-apple-system,sans-serif;font-weight:900;font-size:15px;letter-spacing:-.2px;margin-bottom:12px;color:#fff}
+.frgu-footer-brand span{color:#F24822}
+.frgu-footer-desc{font-size:14px;color:rgba(255,255,255,.55);max-width:270px;margin:0}
+.frgu-footer-col h4{font-family:'Unbounded',-apple-system,sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.9);margin:0 0 14px}
+.frgu-footer-col a{display:block;font-size:14px;color:rgba(255,255,255,.6);margin-bottom:9px}
+.frgu-footer-col a:hover{color:#F24822}
+.frgu-footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;font-size:13px;color:rgba(255,255,255,.5)}
+.frgu-footer-legal{font-size:12.5px;color:rgba(255,255,255,.45)}
+.frgu-footer-docs{display:flex;gap:18px;flex-wrap:wrap}
+.frgu-footer-docs a{color:rgba(255,255,255,.65);border-bottom:1px solid rgba(255,255,255,.2)}
+.frgu-footer-docs a:hover{color:#F24822;border-color:#F24822}
+@media(max-width:900px){.frgu-footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.frgu-footer{padding:44px 20px 36px}.frgu-footer-grid{grid-template-columns:1fr;gap:28px}.frgu-footer-bottom{flex-direction:column;align-items:flex-start}}
+</style>
 </head>
 <body>
 <header class="header" id="header">
   <div class="logo"><span>ФРАНЧАЙЗИНГ</span> <span class="logo-accent">ПО-РУССКИ</span></div>
-  <nav class="nav" id="nav"><a href="index.html">Сообщество</a><a href="calendar.html">Календарь</a><a href="about.html">О нас</a><a href="subscribe.html">Подписка</a><a href="resident.html">Резидентам</a><a href="tour2.html">Тур-Де-Франч</a><a href="market.html">Franch-Marketing</a><a href="masshtab.html">Масштаб</a><a href="info.html">Справочник</a><a href="partners.html">Партнёрам</a><a href="blog.html">Блог</a><a href="https://t.me/franchru" class="nav-cta" target="_blank">Вступить</a></nav>
+  <nav class="nav" id="nav"><a href="index.html" class="here">Сообщество</a><a href="about.html">О нас</a><a href="calendar.html">Календарь</a><a href="masshtab.html">Масштаб</a><a href="tour2.html">Тур-Де-Франч</a><a href="subscribe.html">Подписка</a><a href="resident.html">Резидентам</a><a href="contractor.html">Подрядчикам</a><a href="info.html">Справочник</a><a href="blog.html">Блог</a><a href="https://t.me/franchru" class="nav-cta" target="_blank" rel="noopener">Вступить</a></nav>
   <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
 </header>
 
@@ -284,23 +303,88 @@ a{color:inherit;text-decoration:none}
 </section>
 
 <section class="events fade-in" id="events">
-  <div class="section-label">Календарь событий</div><div class="section-title">Ближайшие мероприятия</div><div class="section-desc">Офлайн-встречи, ток-шоу, вебинары — все мероприятия сообщества.<br><a href="calendar.html" style="color:var(--accent);font-weight:600">Полный календарь и события партнёров →</a></div>
-  <div class="events-timeline">
-    <div class="event-item"><div class="event-date"><div class="event-date-day">24</div><div class="event-date-month">Ноя</div><div class="event-date-year">2026</div></div><a href="market.html" class="event-card"><div class="event-card-header"><span class="event-type event-type-online">Онлайн</span><span class="event-location">12:00 — 20:00 МСК</span></div><div class="event-title">Franch-Marketing 2027</div><div class="event-description">Тенденции и рабочие стратегии продвижения франшиз на будущий год: лидген, бренд, упаковка, площадки, ROMI. Спикеры — те, кто отвечает за поток заявок в своих сетях.</div><div class="event-btn">Подробнее и участие →</div></a></div>
-    <div class="event-item"><div class="event-date"><div class="event-date-day event-date-range">21–22</div><div class="event-date-month">Дек</div><div class="event-date-year">2026</div></div><a href="masshtab.html" class="event-card"><div class="event-card-header"><span class="event-type event-type-offline">Оффлайн</span><span class="event-location">Москва, Пушкинская пл.</span></div><div class="event-title">МАСШТАБ Новогодний + Премия «МАСШТАБ»</div><div class="event-description">21 — 22 декабря. Первый день — Стендап Франчайзеров, корпоратив и премия профессионального признания в Vasilchuki Chaihona № 1. Второй день — экскурсия в MYBOX, Secret Kitchen и Danjiro.</div><div class="event-btn">Подробнее →</div></a></div>
-    <div class="event-item"><time class="event-date" datetime="2026-12-22"><div class="event-date-day">22</div><div class="event-date-month">Дек</div><div class="event-date-year">2026</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-online">Онлайн</span><span class="event-location">Вебинар</span></div><div class="event-title">Итоговый вебинар сообщества</div><div class="event-description">Подводим итоги года, озвучиваем планы на следующий и отмечаем самых активных участников сообщества.</div><div class="event-details">Подробности скоро</div></div></div>
-    <div class="event-item"><time class="event-date" datetime="2027-01-23"><div class="event-date-day">23</div><div class="event-date-month">Янв</div><div class="event-date-year">2027</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-offline">Офлайн</span><span class="event-location">Новосибирск</span></div><div class="event-title">Тур-де-Франч: регионы</div><div class="event-description">Едем в Новосибирск — в гости к FIT SERVICE и 20x80. Знакомимся с командами и смотрим, как устроена работа франчайзинговых компаний изнутри.</div><div class="event-details">Подробности скоро</div></div></div>
-    <div class="event-item"><time class="event-date" datetime="2027-02-16"><div class="event-date-day">16</div><div class="event-date-month">Фев</div><div class="event-date-year">2027</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-online">Онлайн</span><span class="event-location">Онлайн-встреча</span></div><div class="event-title">Продажи во франчайзинге</div><div class="event-description">Встреча о продажах франшиз: обсуждаем работу отдела продаж, воронку, переговоры и взаимодействие с будущими партнёрами.</div><div class="event-details">Подробности скоро</div></div></div>
-    <div class="event-item"><time class="event-date" datetime="2027-03-14"><div class="event-date-day">14</div><div class="event-date-month">Мар</div><div class="event-date-year">2027</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-offline">Офлайн</span><span class="event-location">Съёмки второго сезона</span></div><div class="event-title">Ток-шоу «Франчайзинг по-русски»</div><div class="event-description">Собираемся на съёмки второго сезона ток-шоу «Франчайзинг по-русски». Разговоры об опыте, решениях и реальной работе на рынке франчайзинга.</div><div class="event-details">Подробности скоро</div></div></div>
-    <div class="event-item"><time class="event-date" datetime="2027-03-25"><div class="event-date-day">25</div><div class="event-date-month">Мар</div><div class="event-date-year">2027</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-online">Онлайн</span><span class="event-location">Онлайн-встреча</span></div><div class="event-title">Поддержка партнёров</div><div class="event-description">Всё о запуске, развитии и закрытии партнёров: как выстроить работу сопровождения на каждом этапе.</div><div class="event-details">Подробности скоро</div></div></div>
-    <div class="event-item"><time class="event-date" datetime="2027-04-27"><div class="event-date-day">27</div><div class="event-date-month">Апр</div><div class="event-date-year">2027</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-online">Онлайн</span><span class="event-location">Онлайн-встреча</span></div><div class="event-title">Юридические и налоговые аспекты франчайзинга</div><div class="event-description">Обсуждаем юридические и налоговые вопросы работы франчайзинговых компаний.</div><div class="event-details">Подробности скоро</div></div></div>
-    <div class="event-item"><time class="event-date" datetime="2027-05-23"><div class="event-date-day event-date-range">23–24</div><div class="event-date-month">Май</div><div class="event-date-year">2027</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-offline">Офлайн</span><span class="event-location">Сколково</span></div><div class="event-title">МАСШТАБ — Сколково</div><div class="event-description">Два дня с сообществом в Сколково: встречаемся, обмениваемся опытом и обсуждаем развитие франчайзингового бизнеса.</div><div class="event-details">Подробности скоро</div></div></div>
-    <div class="event-item"><time class="event-date" datetime="2027-06-29"><div class="event-date-day">29</div><div class="event-date-month">Июн</div><div class="event-date-year">2027</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-online">Онлайн</span><span class="event-location">Онлайн-встреча</span></div><div class="event-title">8 историй основателей</div><div class="event-description">Как создаются, развиваются и умирают франчайзинговые компании. Восемь историй от основателей — с опытом, решениями и выводами.</div><div class="event-details">Подробности скоро</div></div></div>
-    <div class="event-item"><time class="event-date" datetime="2027-07-27"><div class="event-date-day">27</div><div class="event-date-month">Июл</div><div class="event-date-year">2027</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-travel">Выезд</span><span class="event-location">Камчатка</span></div><div class="event-title">Тур-де-Франч — Камчатка</div><div class="event-description">Совместная вылазка на край географии необъятной России. Камчатские крабы, вулканы, касатки и другие приключения вместе с сообществом.</div><div class="event-details">Подробности скоро</div></div></div>
-    <div class="event-item"><time class="event-date" datetime="2027-08-24"><div class="event-date-day">24</div><div class="event-date-month">Авг</div><div class="event-date-year">2027</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-online">Онлайн</span><span class="event-location">Онлайн-встреча</span></div><div class="event-title">Финансы франчайзинговой компании</div><div class="event-description">Как грамотно распределять финансовые потоки, учитывать обязательства и управлять деньгами компании, чтобы потом ничего за это не было.</div><div class="event-details">Подробности скоро</div></div></div>
-    <div class="event-item"><time class="event-date" datetime="2027-09-11"><div class="event-date-day event-date-range">11–12</div><div class="event-date-month">Сен</div><div class="event-date-year">2027</div></time><div class="event-card"><div class="event-card-header"><span class="event-type event-type-offline">Офлайн</span><span class="event-location">Москва</span></div><div class="event-title">МАСШТАБ — Москва</div><div class="event-description">Пре-пати перед Buy Brand. Собираемся перед главной выставкой франшиз, чтобы разогнать летнюю тоску и настроиться на высокий франшизный сезон.</div><div class="event-details">Подробности скоро</div></div></div>
+  <div class="section-label">Календарь событий</div><div class="section-title">Ближайшие 3 месяца</div><div class="section-desc">События сообщества «Франчайзинг по-русски» и других организаторов рынка — офлайн-встречи, экскурсии, вебинары и конференции. Обновляется автоматически.</div>
+  <div class="events-timeline" id="home-events-timeline">
+    <p style="color:var(--text-muted);padding:12px 0">Загружаем актуальный календарь…</p>
+  </div>
+  <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:36px">
+    <a href="calendar.html" class="btn-primary" style="padding:15px 32px;font-size:15px">Весь календарь →</a>
+    <a href="https://t.me/rusfranch_bot?start=event_add" target="_blank" rel="noopener" class="btn-secondary" style="padding:15px 28px;font-size:15px">Добавить своё событие в календарь сообщества ↗</a>
   </div>
 </section>
+<script>
+(() => {
+  const box = document.getElementById('home-events-timeline');
+  if (!box) return;
+  const API = 'https://api.frgu.ru/events/events.json';
+  const FALLBACK = 'calendar-events.json';
+  const MONTHS_SHORT = ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
+  const parts = new Intl.DateTimeFormat('en', {timeZone:'Europe/Moscow',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  const p = k => parts.find(x => x.type === k).value;
+  const todayISO = `${p('year')}-${p('month')}-${p('day')}`;
+  const endD = new Date(todayISO + 'T12:00:00Z');
+  endD.setUTCMonth(endD.getUTCMonth() + 3);
+  const limitISO = `${endD.getUTCFullYear()}-${String(endD.getUTCMonth()+1).padStart(2,'0')}-${String(endD.getUTCDate()).padStart(2,'0')}`;
+
+  const esc = s => String(s || '').replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+
+  function renderEvents(list) {
+    const upcoming = (list || [])
+      .filter(e => e && typeof e.date === 'string' && (e.end_date || e.date) >= todayISO && e.date <= limitISO)
+      .sort((a, b) => (a.date + ' ' + (a.time || '')).localeCompare(b.date + ' ' + (b.time || '')) || (a.id || 0) - (b.id || 0));
+
+    if (!upcoming.length) {
+      box.innerHTML = '<p style="color:var(--text-muted)">На ближайшие 3 месяца событий пока не добавлено — загляните в полный календарь или добавьте своё.</p>';
+      return;
+    }
+
+    box.innerHTML = upcoming.map(e => {
+      const d1 = new Date(e.date + 'T12:00:00Z');
+      const d2 = new Date((e.end_date || e.date) + 'T12:00:00Z');
+      const sameDay = e.date === (e.end_date || e.date);
+      const dayTxt = sameDay ? String(d1.getUTCDate()) : `${d1.getUTCDate()}–${d2.getUTCDate()}`;
+      const dayCls = sameDay ? 'event-date-day' : 'event-date-day event-date-range';
+      const monTxt = MONTHS_SHORT[d1.getUTCMonth()];
+      const yrTxt = d1.getUTCFullYear();
+      const fmtCls = e.format === 'online' ? 'event-type-online' : 'event-type-offline';
+      const fmtTxt = e.format === 'online' ? 'Онлайн' : 'Офлайн';
+      const isPartner = e.source === 'partner';
+      const srcBadge = isPartner
+        ? '<span class="event-type" style="background:rgba(13,13,13,0.08);color:#0D0D0D">Событие партнёра</span>'
+        : '';
+      const meta = [e.location, e.time ? e.time + ' МСК' : ''].filter(Boolean).join(' · ');
+      const href = e.url && /^https?:\/\//.test(e.url) ? e.url : `calendar.html#event-${e.id}`;
+      const target = e.url && /^https?:\/\//.test(e.url) && !e.url.includes('frgu.ru') ? ' target="_blank" rel="noopener"' : '';
+      const org = isPartner && e.organizer ? `<div style="font-size:13px;color:var(--text-muted);margin-top:8px">Организатор: ${esc(e.organizer)}</div>` : '';
+      return `<div class="event-item">
+        <time class="event-date" datetime="${esc(e.date)}">
+          <div class="${dayCls}">${esc(dayTxt)}</div>
+          <div class="event-date-month">${monTxt}</div>
+          <div class="event-date-year">${yrTxt}</div>
+        </time>
+        <a href="${esc(href)}"${target} class="event-card">
+          <div class="event-card-header">
+            <span class="event-type ${fmtCls}">${fmtTxt}</span>
+            ${srcBadge}
+            ${meta ? `<span class="event-location">${esc(meta)}</span>` : ''}
+          </div>
+          <div class="event-title">${esc(e.title)}</div>
+          <div class="event-description">${esc(e.description)}</div>
+          ${org}
+          <div class="event-btn">Подробнее →</div>
+        </a>
+      </div>`;
+    }).join('');
+  }
+
+  fetch(API, {cache:'no-store'})
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => renderEvents(d.events))
+    .catch(() => fetch(FALLBACK).then(r => r.json()).then(d => renderEvents(d.events)).catch(() => {
+      box.innerHTML = '<p style="color:var(--text-muted)">Не удалось загрузить календарь. <a href="calendar.html" style="color:var(--accent)">Открыть календарь →</a></p>';
+    }));
+})();
+</script>
 
 <section class="gallery fade-in"><div class="gallery-inner">
   <div class="section-label">Атмосфера</div><div class="section-title">Как проходят наши встречи</div><div class="section-desc">Камеры, живые споры, нетворкинг за кофе — формат, который не даёт скучать.</div>
@@ -420,7 +504,52 @@ a{color:inherit;text-decoration:none}
 
 <section class="cta"><div class="cta-title">Строим франчайзинг,<br>вместе.</div><div class="cta-sub">Вступайте в сообщество, где делают бизнес, а не разговаривают о нём.</div><div style="display:flex;gap:16px;justify-content:center;position:relative;flex-wrap:wrap"><a href="https://t.me/franchru" class="btn-primary" target="_blank">Вступить в Telegram →</a><a href="https://www.youtube.com/@rusfranch/shorts" class="btn-secondary" target="_blank">Смотреть на YouTube</a></div></section>
 
-<footer class="footer"><div class="footer-inner"><div class="footer-grid"><div><div class="footer-brand">ФРАНЧАЙЗИНГ <span class="footer-brand-accent">ПО-РУССКИ</span></div><p class="footer-desc">Делаем рынок франшиз прозрачнее, франчайзи успешнее, а франчайзёров богаче.</p></div><div class="footer-col"><h4>Продукты</h4><a href="index.html">Сообщество</a><a href="about.html">О нас</a><a href="subscribe.html">Подписка</a><a href="resident.html">Резидентам</a><a href="tour2.html">Тур-Де-Франч</a><a href="market.html">Franch-Marketing</a><a href="masshtab.html">Масштаб</a></div><div class="footer-col"><h4>Партнёрство</h4><a href="info.html">Справочник</a><a href="partners.html">Медиа-партнёрам</a><a href="founder.html">Основатель</a><a href="oferta.html">Оферта</a><a href="blog.html">Блог</a></div><div class="footer-col"><h4>Связаться</h4><a href="https://t.me/franchru" target="_blank">Telegram-сообщество</a><a href="https://t.me/Yes_Yasya" target="_blank">@Yes_Yasya</a><a href="https://www.youtube.com/@rusfranch/shorts" target="_blank">YouTube</a><a href="https://www.instagram.com/rus.franch/" target="_blank">Instagram</a></div></div><div class="footer-bottom"><span>© 2024–2026 Франчайзинг по-русски</span><div class="footer-social"><a href="https://t.me/franchru" target="_blank">✈</a><a href="https://www.youtube.com/@rusfranch/shorts" target="_blank">▶</a><a href="https://www.instagram.com/rus.franch/" target="_blank">◎</a></div></div></div></footer>
+<footer class="frgu-footer">
+  <div class="frgu-footer-inner">
+    <div class="frgu-footer-grid">
+      <div>
+        <div class="frgu-footer-brand">ФРАНЧАЙЗИНГ <span>ПО-РУССКИ</span></div>
+        <p class="frgu-footer-desc">Делаем рынок франшиз прозрачнее, франчайзи успешнее, а франчайзёров богаче.</p>
+      </div>
+      <div class="frgu-footer-col">
+        <h4>Сообщество</h4>
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="founder.html">Основатель</a>
+        <a href="calendar.html">Календарь событий</a>
+        <a href="info.html">Справочник участников</a>
+        <a href="blog.html">Блог</a>
+      </div>
+      <div class="frgu-footer-col">
+        <h4>Продукты и участие</h4>
+        <a href="masshtab.html">Форум «Масштаб»</a>
+        <a href="tour2.html">Тур-Де-Франч</a>
+        <a href="talkshow.html">Ток-шоу</a>
+        <a href="subscribe.html">Подписка «Масштаб»</a>
+        <a href="resident.html">Резидент сообщества</a>
+        <a href="contractor.html">Проверенный подрядчик</a>
+        <a href="partners.html">Медиа-партнёрам</a>
+      </div>
+      <div class="frgu-footer-col">
+        <h4>Связаться</h4>
+        <a href="https://t.me/franchru" target="_blank" rel="noopener">Telegram-сообщество</a>
+        <a href="https://t.me/Yes_Yasya" target="_blank" rel="noopener">Менеджер: @Yes_Yasya</a>
+        <a href="https://t.me/frguru" target="_blank" rel="noopener">Партнёрство: @frguru</a>
+        <a href="https://www.youtube.com/@rusfranch/shorts" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/rus.franch/" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:za@frgu.ru">za@frgu.ru</a>
+      </div>
+    </div>
+    <div class="frgu-footer-bottom">
+      <div>© 2024–2027 Франчайзинг по-русски</div>
+      <div class="frgu-footer-legal">ИП Сарапулова Дарья Сергеевна · ИНН 027611813929 · ОГРНИП 312028024200155 · za@frgu.ru</div>
+      <div class="frgu-footer-docs">
+        <a href="oferta.html">Публичная оферта</a>
+        <a href="privacy.html">Политика обработки ПДн</a>
+      </div>
+    </div>
+  </div>
+</footer>
 
 <script>
 const header=document.getElementById('header');window.addEventListener('scroll',()=>{header.classList.toggle('scrolled',window.scrollY>60)});
