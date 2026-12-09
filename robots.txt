@@ -6,5 +6,28 @@ Disallow: /webinars-preview.html
 Disallow: /webinars-block.html
 Disallow: /live.html
 
+# AI Search & Answer Engines (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Host: https://www.frgu.ru
 Sitemap: https://www.frgu.ru/sitemap.xml
+# LLMs directory: https://www.frgu.ru/llms.txt
